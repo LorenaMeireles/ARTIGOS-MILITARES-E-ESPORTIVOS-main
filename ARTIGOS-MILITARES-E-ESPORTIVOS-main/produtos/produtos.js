@@ -1,0 +1,1936 @@
+const PRODUTOS = [
+  // ================= PRODUTOS EM DESTAQUES =================
+  
+  // ================= EQUIPAMENTOS MILITARES =================
+  {
+    id: 202,
+    nome: "Calça Masculina Jogger Cargo em Moletom – Conforto Streetwear com Bolsos Laterais",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../equipamentosMilitares/equipamentosFoto/CALÇAS 3.jpeg",
+    descricao:"A Calça Jogger Cargo em Moletom é a peça-chave para quem busca unir o estilo urbano do streetwear ao máximo conforto térmico. Confeccionada em moletom de alta qualidade, muitas vezes com interior flanelado ou peluciado, ela é ideal para os dias mais frios e para o uso casual diário. Seu design moderno apresenta o prático corte jogger com punhos elásticos nos tornozelos e cintura ajustável por cordão, garantindo um caimento perfeito e arrojado. Os bolsos laterais estilo cargo não apenas conferem um visual utilitário e estiloso, mas também oferecem praticidade extra para carregar pequenos objetos com segurança. Versátil e resistente, esta calça é a escolha ideal para compor looks despojados, seja para atividades ao ar livre, treinos ou para relaxar com estilo."
+  },
+
+  {
+    id: 203,
+    nome: "Calça Masculina Jogger Cargo em Sarja – Bege Caqui com 6 Bolsos e Cordão Ajustável",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../equipamentosMilitares/equipamentosFoto/CALÇAS 4.jpeg",
+    descricao:"A Calça Masculina Jogger Cargo é a união definitiva entre o estilo utilitário e o conforto moderno, sendo ideal para compor looks urbanos e casuais com atitude. Confeccionada em sarja de alta qualidade, a peça apresenta uma modelagem ajustada ao corpo com punhos elásticos nos tornozelos e cós com cordão para um ajuste personalizado e seguro. Seu design funcional conta com 6 bolsos estratégicos, incluindo os icônicos bolsos laterais cargo, perfeitos para carregar itens essenciais como celular e carteira com praticidade. Disponível na versátil cor bege caqui, esta calça resistente oferece um caimento impecável e durabilidade para o uso diário, sendo a escolha certa para quem não abre mão de versatilidade e bem-estar."
+  },
+
+  {
+    id: 204,
+    nome: "Calça Tática Militar Cargo – Resistente à Água e Anti-Rasgo com 9 Bolsos Utilitários",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../equipamentosMilitares/equipamentosFoto/CALÇAS 5.jpeg",
+    descricao:"A Calça Tática Militar Cargo foi projetada para oferecer durabilidade extrema e funcionalidade superior em atividades ao ar livre, missões táticas ou trabalhos pesados. Confeccionada em tecido de alta resistência (Ripstop ou algodão com elastano), ela conta com tecnologia à prova d'água e proteção contra desgaste, garantindo conforto mesmo em condições adversas. Seu design inteligente inclui até 9 bolsos de desempenho, permitindo o armazenamento seguro de ferramentas e equipamentos essenciais com acesso rápido e organizado. Com corte reto e costuras reforçadas, esta peça une o estilo robusto do exército à flexibilidade necessária para escaladas, trilhas e treinamentos intensos."
+  },
+
+  {
+    id: 205,
+    nome: "Calça Tática Militar Masculina IX7 Verde Oliva – Impermeável com Bolsos Cargo e Reforço de Joelho",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../equipamentosMilitares/equipamentosFoto/CALÇAS 6.jpeg",
+    descricao:"A Calça Tática Militar IX7 Verde Oliva é o equipamento definitivo para profissionais e entusiastas de aventura que exigem máxima resistência e funcionalidade em terrenos desafiadores. Confeccionada em tecido Ripstop de alta densidade com acabamento repelente à água, esta peça é imune a rasgos e furos, proporcionando segurança em trilhas, treinamentos táticos ou missões operacionais. Seu design estratégico conta com 10 bolsos utilitários de rápido acesso, joelhos articulados e reforçados para maior mobilidade, além de um corte anatômico que garante conforto absoluto durante longas jornadas. Combinando a robustez do padrão exército com a versatilidade urbana, esta calça tática oferece a durabilidade necessária para enfrentar qualquer missão com estilo e eficiência."
+  },
+
+  {
+    id: 206,
+    nome: "Calça Tática Militar Masculina IX9 Cinza Wolf – Resistente à Água com Bolsos Táticos e Joelho Reforçado",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../equipamentosMilitares/equipamentosFoto/CALÇAS 7.jpeg",
+    descricao:"A Calça Tática Militar IX9 na cor Cinza Wolf é o equilíbrio perfeito entre discrição urbana e desempenho operacional extremo, sendo ideal para missões táticas, trabalho pesado ou aventuras ao ar livre. Confeccionada em tecido Ripstop de alta resistência com acabamento repelente a líquidos, esta peça é projetada para suportar rasgos e abrasões sem comprometer a flexibilidade do operador. Seu design estratégico conta com múltiplos bolsos de rápido acesso, incluindo compartimentos para canivetes e lanternas, além de joelhos articulados que proporcionam total liberdade de movimento em qualquer terreno. Com um corte slim moderno e durabilidade superior, esta calça une a funcionalidade do padrão exército a um visual versátil que transita perfeitamente entre a natureza e a cidade."
+  },
+
+  {
+    id: 207,
+    nome: "Calça Tática Militar Masculina Black Ops – Impermeável com 10 Bolsos e Tecido Ripstop Premium",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../equipamentosMilitares/equipamentosFoto/CALÇAS 8.jpeg",
+    descricao:"A Calça Tática Militar Black Ops é a escolha definitiva para profissionais de segurança, entusiastas de airsoft e aventureiros que não abrem mão de resistência extrema e funcionalidade no dia a dia. Confeccionada em tecido Ripstop de alta durabilidade, esta peça é projetada para ser imune a rasgos e furos, contando com um acabamento repelente à água que mantém o usuário seco mesmo em condições adversas. Seu design estratégico de combate apresenta até 10 bolsos utilitários de rápido acesso, ideais para carregar carregadores, lanternas e ferramentas essenciais com organização e agilidade. Com reforços nos joelhos e um corte anatômico que permite total liberdade de movimento, esta calça une a robustez do padrão militar a um visual urbano discreto e imponente, sendo perfeita para missões táticas ou uso casual robusto. "
+  },
+
+  {
+    id: 208,
+    nome: "Cinto Tático Militar com Fivela de Metal e Engate Rápido – Nylon de Alta Resistência",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../equipamentosMilitares/equipamentosFoto/CINTO 1.jpeg",
+    descricao:"O Cinto Tático Militar com Fivela de Engate Rápido é o acessório definitivo para quem exige máxima segurança, agilidade e durabilidade em operações táticas ou no uso cotidiano. Fabricado em nylon ecológico de alta densidade, ele oferece uma estrutura respirável e extremamente resistente a deformações, suportando o peso de coldres e acessórios sem ceder. O grande destaque deste modelo é sua fivela metálica de liberação rápida (quick-release), que permite travar o cinto de forma segura com um clique e soltá-lo instantaneamente quando necessário, proporcionando uma praticidade inigualável. Com design unissex e ajuste totalmente personalizável, este cinto adapta-se perfeitamente a calças táticas, jeans ou uniformes operacionais, sendo a escolha ideal para profissionais de segurança, praticantes de airsoft e entusiastas de atividades ao ar livre."
+  },
+
+  {
+    id: 209,
+    nome: "Mochila Tática Militar Assault 30L – Impermeável com Sistema MOLLE e 4 Compartimentos",
+    categoria: "equipamentos militares",
+    preco: 290.00,
+    imagem: "../equipamentosMilitares/equipamentosFoto/MOCHILA 1.jpeg",
+    descricao:"A Mochila Tática Assault de 30 Litros foi projetada para oferecer o máximo de organização e resistência, sendo a escolha ideal para militares, praticantes de airsoft, pescadores e entusiastas de atividades ao ar livre. Confeccionada em tecido Oxford 600D de alta densidade com forro interno resinado, esta mochila é resistente à água e a abrasões, garantindo a proteção dos seus equipamentos em qualquer clima. Seu design funcional conta com dois compartimentos principais espaçosos e dois bolsos frontais de fácil acesso, todos com zíperes duplos reforçados para maior segurança. O sistema MOLLE frontal e lateral permite a fixação modular de bolsos extras e acessórios, enquanto as alças acolchoadas e ajustáveis com cintas de peito e abdômen proporcionam um ajuste ergonômico e estável mesmo em longas jornadas."
+  },
+
+
+  {
+    id: 210,
+    nome: "Mochila Tática Militar Assault 30L Black – Impermeável com Sistema MOLLE e Painel de Velcro",
+    categoria: "equipamentos militares",
+    preco: 290.00,
+    imagem: "../equipamentosMilitares/equipamentosFoto/MOCHILA 2.jpeg",
+    descricao:"A Mochila Tática Assault Black de 30 Litros é o equipamento definitivo para quem busca versatilidade e resistência extrema, seja no uso operacional, em trilhas ou no cotidiano urbano. Fabricada em tecido de alta densidade com revestimento interno resinado, ela oferece excelente resistência à água e proteção para seus equipamentos. Seu design inteligente conta com o sistema modular MOLLE, que permite a fixação de bolsos extras, e um painel de velcro frontal para personalização com patches. Composta por dois compartimentos principais amplos e dois bolsos externos frontais, ela garante organização total, enquanto as alças acolchoadas e as cintas de compressão lateral proporcionam conforto ergonômico e estabilidade de carga durante o uso prolongado."
+  },
+
+  {
+    id: 211,
+    nome: "Mochila Tática Militar Combat 40L – Refletiva, Impermeável e com Sistema MOLLE",
+    categoria: "equipamentos militares",
+    preco: 290.00,
+    imagem: "../equipamentosMilitares/equipamentosFoto/MOCHILA 3.jpeg",
+    descricao:"A Mochila Tática Militar Combat de 40 Litros foi projetada para aventureiros e profissionais que exigem durabilidade extrema e organização superior em suas missões. Confeccionada em tecido Oxford 900D de alta densidade com revestimento interno em PVC, ela é altamente resistente à água e a abrasões. Seu design robusto conta com o sistema modular MOLLE completo, permitindo a fixação de bolsos extras e acessórios, além de uma tira em Y frontal com fivela ideal para prender jaquetas ou equipamentos leves. Um diferencial de segurança é a faixa refletora noturna, que garante visibilidade em ambientes de pouca luz. Com alças acolchoadas, ventiladas e ergonômicas, além de compartimento acolchoado para notebook de até 17 polegadas, esta mochila oferece o conforto necessário para trilhas, camping, viagens ou uso tático intenso."
+  },
+
+  {
+    id: 212,
+    nome: "Mochila Tática Militar Combat 40L Verde Oliva – Impermeável com Sistema MOLLE e Faixa Refletiva",
+    categoria: "equipamentos militares",
+    preco: 290.00,
+    imagem: "../equipamentosMilitares/equipamentosFoto/MOCHILA 4.jpeg",
+    descricao:"A Mochila Tática Militar Combat de 40 Litros na cor verde oliva foi projetada para aventureiros e profissionais que exigem durabilidade extrema e organização superior em suas missões. Confeccionada em tecido Oxford 900D de alta densidade com revestimento interno em PVC, ela é altamente resistente à água e a abrasões, protegendo seus equipamentos em qualquer ambiente. Seu design robusto conta com o sistema modular MOLLE completo para fixação de acessórios, além de uma prática tira em Y frontal para prender jaquetas ou sacos de dormir. Equipada com uma faixa refletora para segurança noturna, alças ergonômicas ventiladas e compartimento acolchoado para notebook de até 17 polegadas, esta mochila oferece o conforto e a versatilidade necessários para trilhas, camping, viagens ou uso tático intenso."
+  },
+
+  {
+    id: 213,
+    nome: "Mochila Tática Militar Combat 40L Black – Impermeável com Sistema MOLLE e Faixa Refletiva",
+    categoria: "equipamentos militares",
+    preco: 290.00,
+    imagem: "../equipamentosMilitares/equipamentosFoto/MOCHILA 5.jpeg",
+    descricao:"A Mochila Tática Militar Combat de 40 Litros na cor preta é o equipamento definitivo para quem busca resistência extrema e um visual imponente, seja em missões táticas, trilhas ou no cotidiano urbano. Confeccionada em tecido Oxford 900D de alta densidade com revestimento interno em PVC, ela é altamente resistente à água e a abrasões, garantindo a proteção total dos seus pertences. Seu design funcional conta com o sistema modular MOLLE completo para fixação de acessórios, uma prática tira em Y frontal para prender jaquetas e faixas refletoras que proporcionam segurança em ambientes de baixa visibilidade. Com compartimento acolchoado para notebook de até 17 polegadas e alças ergonômicas ventiladas, esta mochila oferece o equilíbrio perfeito entre ampla capacidade de carga e conforto prolongado para qualquer desafio."
+  },
+
+  {
+    id: 214,
+    nome: "Mochila Tática Militar Assault 50L – Impermeável com Sistema MOLLE e Painel para Patches",
+    categoria: "equipamentos militares",
+    preco: 290.00,
+    imagem: "../equipamentosMilitares/equipamentosFoto/MOCHILA 6.jpeg",
+    descricao:"A Mochila Tática Assault de 50 Litros é o equipamento definitivo para quem busca o máximo de espaço e resistência em missões de longa duração, expedições de sobrevivência ou viagens de aventura. Confeccionada em tecido Oxford 600D de alta densidade com revestimento interno resinado, esta mochila é projetada para ser impermeável e altamente resistente a rasgos e abrasões. Seu design funcional de grande porte conta com diversos compartimentos estratégicos, incluindo divisórias para notebook de até 17 polegadas, sistema modular MOLLE para acoplagem de acessórios extras e um amplo painel de velcro frontal para personalização com patches e identificadores. Equipada com alças ergonômicas acolchoadas, cintas de compressão lateral e cinturão abdominal, ela garante uma distribuição de peso equilibrada e conforto superior mesmo em caminhadas prolongadas com carga máxima."
+  },
+
+  {
+    id: 215,
+    nome: "Mochila Tática Militar Assault 45L/50L – Impermeável com Sistema MOLLE e Patch Bandeira",
+    categoria: "equipamentos militares",
+    preco: 290.00,
+    imagem: "../equipamentosMilitares/equipamentosFoto/MOCHILA 7.jpeg",
+    descricao:"A Mochila Tática Militar Assault é o equipamento definitivo para quem busca máxima capacidade e resistência em missões táticas, acampamentos ou no uso diário intenso. Confeccionada em tecido Oxford de alta densidade com revestimento impermeável, ela oferece proteção total contra água e desgaste, garantindo a segurança de seus pertences em qualquer ambiente. Seu design funcional conta com múltiplos compartimentos espaçosos, incluindo divisórias para notebook de até 17 polegadas, sistema modular MOLLE para acoplar acessórios extras e um painel de velcro frontal que acompanha o patch da bandeira. Com alças acolchoadas ergonômicas e cintas de compressão, esta mochila de 45 a 50 litros assegura conforto superior e estabilidade de carga para longas jornadas e aventuras extremas."
+  },
+
+  {
+    id: 216,
+    nome: "Mochila Tática Militar Assault 50L Black – Impermeável com Sistema MOLLE e Patch EUA",
+    categoria: "equipamentos militares",
+    preco: 290.00,
+    imagem: "../equipamentosMilitares/equipamentosFoto/MOCHILA 8.jpeg",
+    descricao:"A Mochila Tática Assault Black de 50 Litros é o equipamento definitivo para quem busca versatilidade e resistência extrema, seja no uso operacional, em trilhas ou no cotidiano urbano. Fabricada em tecido de alta densidade (Nylon 900D ou 1000D) com revestimento interno resinado, ela oferece excelente resistência à água e proteção contra rasgos e abrasões. Seu design funcional conta com o sistema modular MOLLE, que permite a fixação de bolsos extras, e um painel de velcro frontal que acompanha o patch da bandeira dos EUA. Composta por dois compartimentos principais amplos e dois bolsos externos frontais, ela garante organização total, enquanto as alças acolchoadas ergonômicas e as cintas de compressão lateral proporcionam estabilidade de carga e conforto durante o uso prolongado."
+  },
+
+  {
+    id: 217,
+    nome: "Mochila de Hidratação Tática Militar Camelback cor Baje – Refil de 3 Litros à Prova D'água",
+    categoria: "equipamentos militares",
+    preco: 170.00,
+    imagem: "../produtosEmDestaques/camelback baje.jpeg",
+    descricao:"A Mochila de Hidratação Tática Militar é o acessório essencial para manter a performance e o corpo hidratado em atividades de alta intensidade e longa duração. Projetada para oferecer o máximo de estabilidade e conforto, ela é ideal para ciclistas, motociclistas, corredores e praticantes de trilhas que precisam de água ao alcance imediato sem interromper o percurso. Confeccionada em náilon 600D de alta resistência e à prova d'água, esta mochila protege seus pertences em ambientes úmidos e suporta o desgaste de terrenos acidentados. O conjunto acompanha um reservatório de 3 litros de fácil higienização, equipado com mangueira e bico de sucção prático que garante um fluxo contínuo de água. Com alças de ombro ajustáveis e tirante de peito reforçado, a mochila permanece fixa ao corpo mesmo durante movimentos bruscos, evitando vibrações indesejadas. Além do compartimento principal para o refil, ela possui bolsos adicionais para armazenar itens essenciais como chaves, celular e ferramentas, unindo funcionalidade tática a um design leve e aerodinâmico."
+  },
+
+  {
+    id: 218,
+    nome: "Mochila de Hidratação Tática Militar Camelback cor Black – Refil de 3 Litros à Prova D'água",
+    categoria: "equipamentos militares",
+    preco: 170.00,
+    imagem: "../produtosEmDestaques/camelback preto.jpeg",
+    descricao:"A Mochila de Hidratação Tática Militar é o acessório essencial para manter a performance e o corpo hidratado em atividades de alta intensidade e longa duração. Projetada para oferecer o máximo de estabilidade e conforto, ela é ideal para ciclistas, motociclistas, corredores e praticantes de trilhas que precisam de água ao alcance imediato sem interromper o percurso. Confeccionada em náilon 600D de alta resistência e à prova d'água, esta mochila protege seus pertences em ambientes úmidos e suporta o desgaste de terrenos acidentados. O conjunto acompanha um reservatório de 3 litros de fácil higienização, equipado com mangueira e bico de sucção prático que garante um fluxo contínuo de água. Com alças de ombro ajustáveis e tirante de peito reforçado, a mochila permanece fixa ao corpo mesmo durante movimentos bruscos, evitando vibrações indesejadas. Além do compartimento principal para o refil, ela possui bolsos adicionais para armazenar itens essenciais como chaves, celular e ferramentas, unindo funcionalidade tática a um design leve e aerodinâmico."
+  },
+
+  {
+    id: 219,
+    nome: "Mochila de Hidratação Tática Militar Verde Oliva – Refil de 3 Litros à Prova D'água",
+    categoria: "equipamentos militares",
+    preco: 170.00,
+    imagem: "../produtosEmDestaques/camelback verde.jpeg",
+    descricao:"A Mochila de Hidratação Tática Militar na cor verde-oliva é o equipamento essencial para quem busca performance e autonomia em atividades de longa duração como ciclismo, corrida de montanha, trilhas e operações de airsoft. Fabricada em náilon 600D de alta densidade, ela oferece resistência superior a rasgos e é à prova d'água, protegendo seu reservatório e itens pessoais em qualquer condição climática. O kit completo inclui um refil interno de 3 litros fabricado em material atóxico, com mangueira revestida e bico de sucção ergonômico com trava, permitindo uma hidratação rápida e contínua sem que você precise parar o movimento. Seu design leve e aerodinâmico conta com alças de ombro e peitorais totalmente ajustáveis que garantem um encaixe firme ao corpo, eliminando vibrações e proporcionando o máximo de conforto térmico e mobilidade em todos os seus desafios ao ar livre."
+  },
+
+  {
+    id: 220,
+    nome: "Cantil Militar de Polipropileno 900ml Verde Oliva – Padrão Forças Armadas",
+    categoria: "equipamentos militares",
+    preco: 50.00,
+    imagem: "../produtosEmDestaques/cantil.jpeg",
+    descricao:"O Cantil Militar de 900ml é um item indispensável para quem busca resistência e funcionalidade em operações táticas, acampamentos ou treinamentos de sobrevivência. Fabricado em polipropileno de alta densidade, este modelo é extremamente robusto, imune a furos e rachaduras, além de não amassar nem enferrujar. Seu design clássico apresenta o visor texturizado com a inscrição EXCLUSIVO PARA ÁGUA, garantindo segurança no armazenamento de líquidos. Possui tampa com vedação eficiente e alça plástica integrada para evitar a perda do acessório. Leve e ergonômico, o cantil encaixa-se perfeitamente em capas térmicas e porta-cantis de cinto, sendo o padrão confiável utilizado por diversas forças armadas para hidratação em campo."
+  },
+
+  {
+    id: 221,
+    nome: "Colete Tático Militar Modular Assault – Sistema MOLLE e Multibolsos para Airsoft e Paintball",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../produtosEmDestaques/colete tático militar preto.jpeg",
+    descricao:"O Colete Tático Militar Modular Assault foi desenvolvido para oferecer o máximo de funcionalidade, proteção e agilidade em operações de campo, treinamentos táticos ou jogos de Airsoft e Paintball. Confeccionado em poliéster de alta densidade (900D ou Oxford 600D), ele apresenta uma estrutura extremamente durável, resistente a rasgos e abrasões. Seu design versátil conta com o sistema modular MOLLE, permitindo que você reorganize ou adicione novos compartimentos conforme a necessidade da missão. O colete vem equipado com diversos bolsos estratégicos, incluindo três porta-carregadores frontais de fácil acesso, bolsos utilitários superiores para documentos ou rádio, e compartimentos laterais para equipamentos extras. Com alças de ombro acolchoadas e sistemas de ajuste lateral por fivelas de engate rápido, ele garante um caimento anatômico e confortável para diferentes biotipos (tamanho único ajustável). Além disso, o modelo permite a inserção de placas de proteção frontal e traseira, unindo segurança extrema a um visual operacional imponente e profissional."
+  },
+
+  {
+    id: 222,
+    nome: "Colete Tático Modular Plate Carrier – Sistema MOLLE com Porta-Carregadores e Bolsos Utilitários",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../produtosEmDestaques/colete tático militar.jpeg",
+    descricao:"O Colete Tático Modular Plate Carrier foi desenvolvido para oferecer o máximo de eficiência operacional e proteção em jogos de Airsoft, Paintball ou treinamentos militares. Confeccionado em Nylon 1000D de alta densidade, este modelo é extremamente resistente ao desgaste e à tração, garantindo durabilidade em condições severas. Seu design modular conta com o sistema MOLLE em toda a superfície, permitindo a personalização total com a adição de novos bolsos e acessórios. O colete já vem equipado com três porta-carregadores frontais, bolsos utilitários laterais e compartimento para rádio, além de permitir a inserção de placas de proteção interna. Com alças acolchoadas e sistemas de ajuste rápido na cintura e ombros, ele proporciona um encaixe anatômico e confortável para qualquer missão."
+  },
+
+  {
+    id: 223,
+    nome: "Lenço Tático Shemagh Militar Verde Oliva – Proteção contra Sol, Vento e Areia",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../produtosEmDestaques/lenço tático verde militar.jpeg",
+    descricao:"O Lenço Tático Shemagh (ou Keffiyeh) é um acessório envoltório extremamente versátil e tradicional, indispensável para quem busca proteção e estilo em ambientes externos. Originalmente utilizado no Oriente Médio para proteger a cabeça e o rosto de condições climáticas adversas, este modelo tornou-se um item padrão para praticantes de Airsoft, Paintball, trekking no deserto e entusiastas de sobrevivencialismo."
+  },
+
+  {
+    id: 224,
+    nome: "Lenço Tático Shemagh Militar – Proteção contra Sol, Vento e Poeira para Airsoft e Trekking",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../produtosEmDestaques/lenço tático verde musgo-verde militar.jpeg",
+    descricao:"O Lenço Tático Shemagh (Keffiyeh) é um acessório indispensável para operadores de Airsoft e aventureiros que buscam proteção extrema com um visual autêntico e funcional. Confeccionado em tecido de alta qualidade, sua trama respirável e leve garante conforto térmico tanto no calor intenso quanto no frio, protegendo eficazmente o rosto e o pescoço contra poeira, areia, vento e detritos. Com dimensões generosas (geralmente 110cm x 110cm), este lenço versátil permite diversas formas de amarração, podendo ser utilizado como máscara facial, turbante, cachecol ou até bandagem de emergência. Seu design tradicional com padrão camuflado e franjas laterais não apenas oferece camuflagem tática superior em ambientes de mata e cerrado, mas também se destaca como um acessório de moda militar atemporal e resistente para qualquer missão ou aventura ao ar livre"
+  },
+
+  {
+    id: 225,
+    nome: "Lenço Tático Shemagh Militar Verde Oliva – Proteção para Cabeça e Rosto para Airsoft e Trilhas",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../produtosEmDestaques/lenço tático verde musgo.jpeg",
+    descricao:"O Lenço Tático Shemagh (Keffiyeh) é o acessório definitivo para quem busca proteção absoluta contra as intempéries em missões de Airsoft, Paintball ou aventuras no deserto e mata fechada. Confeccionado em tecido de algodão de alta qualidade, ele oferece uma trama leve e respirável que garante conforto térmico tanto no calor quanto no frio, protegendo eficazmente o rosto, pescoço e cabeça contra sol intenso, vento, areia e insetos. Com dimensões aproximadas de 110cm x 110cm, sua versatilidade permite diversas formas de amarração, servindo como máscara facial, turbante ou até bandagem de emergência em situações críticas. Este modelo tradicional em verde oliva com padrão xadrez tático não apenas proporciona uma camuflagem eficiente em diversos ambientes, mas também agrega um visual robusto e profissional ao seu kit operacional."
+  },
+
+  {
+    id: 226,
+    nome: "Poncho Tático Militar Impermeável Patrol – Capa de Chuva com Compartimento para Mochila e Bolso Frontal",
+    categoria: "equipamentos militares",
+    preco: 199.90,
+    imagem: "../produtosEmDestaques/poncho verde militar.jpeg",
+    descricao:"O Poncho Tático Militar Patrol é o equipamento definitivo para proteção contra intempéries em missões de longa duração, trekking e atividades de sobrevivência. Desenvolvido com um corte oversized inteligente, ele foi projetado para cobrir totalmente não apenas o operador, mas também sua mochila e equipamentos, garantindo que tudo permaneça seco mesmo sob chuvas intensas. Confeccionado em material de alta resistência (como Nylon Ripstop ou Poliéster emborrachado), este poncho é 100% impermeável e conta com costuras seladas para máxima vedação."
+  },
+
+  // ================= CALÇADOS SOCIETY =================
+  {
+    id: 301,
+    nome: "Chuteira adidas Predator Accuracy.4 Futsal – Preta e Rosa com Solado de Alta Tração",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY ADIDAS.png",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"A Chuteira adidas Predator Accuracy.4 foi projetada para jogadores que buscam controle absoluto e precisão cirúrgica em quadras de futsal. Seu cabedal sintético macio apresenta uma textura sutil que auxilia no domínio da bola, enquanto o design anatômico garante um ajuste firme e confortável durante movimentos rápidos e mudanças de direção. O grande destaque visual fica por conta da combinação icônica de preto com detalhes vibrantes em rosa e as clássicas três listras da marca. Equipada com um solado de borracha non-marking que não deixa marcas na quadra, esta chuteira oferece tração superior e estabilidade, sendo a escolha ideal para quem deseja ditar o ritmo do jogo com estilo e performance profissional."
+  },
+
+  {
+    id: 302,
+    nome: "Chuteira Society Botinha CR7 – Mercurial Flyknit com Cano Alto e Trava Fixa",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY CR7.png",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"A Chuteira Society CR7 foi projetada para os pequenos craques que buscam velocidade, controle e o visual icônico de um dos maiores jogadores do mundo. Com um design de botinha e cano alto em nylon, este modelo oferece um ajuste firme e suporte extra ao tornozelo, garantindo segurança durante dribles e mudanças rápidas de direção. O cabedal sintético com tecnologia de microtextura proporciona um toque de bola preciso, enquanto o solado emborrachado com travas específicas para gramado sintético entrega máxima tração e estabilidade. Leve, resistente e totalmente costurada para maior durabilidade, esta chuteira une performance e estilo vibrante em branco e rosa para destacar o talento do seu filho em campo."
+  },
+
+  {
+    id: 303,
+    nome: "SOCIETY MESSI LARANJA",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY MESSI LARANJA.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 304,
+    nome: "SOCIETY MESSI PRETA",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY MESSI PRETA.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 305,
+    nome: "SOCIETY MESSI",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY MESSI.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 306,
+    nome: "SOCIETY NIKE CINZA AZUL",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY NIKE CINZA AZUL.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 307,
+    nome: "SOCIETY NIKE CR7",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY NIKE CR7.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 308,
+    nome: "SOCIETY NIKE PRETA AMARELA",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY NIKE PRETA AMARELA.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 309,
+    nome: "SOCIETY NIKE",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY NIKE.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 310,
+    nome: "SOCIETY UMBRO AZUL",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY UMBRO AZUL.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 311,
+    nome: "SOCIETY UMBRO BRANCO AZUL",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY UMBRO BRANCO AZUL.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 312,
+    nome: "SOCIETY UMBRO BRANCO E PRETO",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY UMBRO BRANCO E PRETO.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 313,
+    nome: "SOCIETY UMBRO CINZA",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY UMBRO CINZA.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 314,
+    nome: "SOCIETY UMBRO LARANJA AZUL",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY UMBRO LARANJA AZUL.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 315,
+    nome: "SOCIETY UMBRO PRETA VERDE",
+    categoria: "Society",
+    preco: 180.00,
+    imagem: "../calcados/society/SOCIETY UMBRO PRETA VERDE.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 316,
+    nome: "SOCIETY UMBRO PRETO PRATA",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY UMBRO PRETO PRATA.png",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 317,
+    nome: "",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY1.jpeg",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 318,
+    nome: "",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY2.jpeg",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 319,
+    nome: "",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY3.jpeg",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 320,
+    nome: "",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY4.jpeg",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 321,
+    nome: "",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY5.jpeg",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 322,
+    nome: "",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY6.jpeg",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 323,
+    nome: "",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY7.jpeg",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  {
+    id: 324,
+    nome: "",
+    categoria: "Society",
+    preco:180.00,
+    imagem: "../calcados/society/SOCIETY8.jpeg",
+    tamanho: ["38", "39", "40", "41"] // NOVO CAMPO
+  },
+
+  // ================= CALÇADOS TENIS =================
+  {
+    id: 401,
+    nome: "Tênis Nike ZoomX Invincible Run 3 Feminino – Preto e Pink com Amortecimento de Alta Performance",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/novo 1.jpeg",
+    tamanho: ["38", "39", "40", "41"],
+    descricao:"O Tênis Nike ZoomX Invincible Run 3 foi projetado para oferecer o máximo de suporte e conforto, sendo a escolha ideal para corredoras que buscam uma experiência de amortecimento responsiva e estável. Sua entressola conta com a tecnologia ZoomX, que proporciona um retorno de energia inigualável e protege as articulações durante treinos intensos ou caminhadas prolongadas. O cabedal em mesh respirável garante ventilação constante, enquanto o design moderno em preto com detalhes vibrantes em pink une estilo e funcionalidade. Com um solado durável que oferece excelente tração, este modelo é perfeito para quem deseja elevar o desempenho esportivo com total segurança e leveza em cada passo." // NOVO CAMPO
+  },
+
+  {
+    id: 402,
+    nome: "Tênis Nike Downshifter – Branco com Detalhes Roxos e Amortecimento Leve",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/novo 2.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Nike Downshifter 11 foi desenvolvido para oferecer o suporte leve e flexível necessário para manter você em movimento, seja em corridas, caminhadas ou treinos na academia. Seu cabedal é confeccionado em mesh de tramas abertas, que auxilia na ventilação interna e afasta o suor, garantindo flexibilidade e conforto durante todo o uso. A entressola em espuma macia proporciona um amortecimento duradouro e responsivo em cada passada, enquanto o solado de borracha resistente oferece excelente tração e aderência em diferentes superfícies. Com um design moderno e minimalista em branco com detalhes em roxo, este modelo une funcionalidade e estilo para atletas que buscam performance e bem-estar."
+  },
+
+  {
+    id: 403,
+    nome: "Tênis Nike Air Zoom NK 47 Feminino – Preto e Pink com Solado Respingo e Amortecimento Reativo",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/novo 3.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Nike Air Zoom NK 47 foi projetado para mulheres que buscam alta performance sem abrir mão de um estilo marcante em seus treinos e corridas. Com um design aerodinâmico e moderno, este modelo apresenta um cabedal em mesh de tramas abertas que garante respirabilidade máxima e leveza em cada passada. O grande destaque visual é o seu solado robusto com acabamento em respingo de tinta, que abriga a tecnologia de amortecimento reativo para proteger as articulações e proporcionar um retorno de energia eficiente. Os detalhes em pink vibrante no logotipo e no contraforte contrastam perfeitamente com o preto profundo da peça, criando um visual arrojado ideal para a academia, caminhadas ou o uso casual esportivo de alta durabilidade."
+  },
+
+  {
+    id: 404,
+    nome: "Tênis adidas Adizero Adios Pro 3 – Solar Red com Placa de Carbono e Espuma Lightstrike Pro",
+    categoria: "tenis",
+    preco:190.00,
+    imagem: "../calcados/tenis/novo 4.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Adizero Adios Pro 3 é o ápice da linha racing da adidas, desenvolvido em colaboração com atletas de elite para quebrar recordes em maratonas e competições de longa distância. Sua entressola conta com duas camadas da inovadora espuma Lightstrike Pro, o material mais macio e responsivo da marca, que amortece cada passo e ajuda a manter a energia por mais tempo. O grande diferencial tecnológico são as hastes ENERGYRODS 2.0 com infusão de carbono, que proporcionam uma rigidez leve e anatomicamente projetada para uma transição de passada explosiva, ágil e eficiente. Com um cabedal em mesh ultraleve e respirável, o modelo oferece suporte preciso onde o atleta mais necessita, enquanto o solado de borracha Continental garante tração superior para dominar qualquer percurso."
+  },
+
+  {
+    id: 405,
+    nome: "Tênis de Corrida Profissional Flame 6U – Placa de Carbono e Amortecimento Reativo",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/novo 5.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis de Corrida Flame 6U é o equipamento definitivo para maratonistas e corredores que buscam quebrar recordes com o auxílio de tecnologia de ponta. Sua construção inovadora conta com uma placa de carbono de extensão total integrada à entressola, proporcionando uma propulsão explosiva e um retorno de energia incomparável a cada passada. O cabedal em mesh de dupla camada oferece máxima respirabilidade e um ajuste seguro, enquanto o sistema de amortecimento ultraleve absorve impactos severos, reduzindo a fadiga muscular em percursos de longa distância. Com um design aerodinâmico agressivo e solado de borracha de alta tração, este modelo une estabilidade extrema e leveza para garantir que você domine o asfalto com velocidade e estilo."
+  },
+
+  {
+    id: 406,
+    nome: "Tênis de Corrida Profissional Velocity Carbon 3.0 – Placa de Carbono e Amortecimento Reativo",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/novo 6.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Velocity Carbon 3.0 é o equipamento definitivo para corredores que buscam superar seus limites e alcançar novos recordes no asfalto. Desenvolvido com a avançada tecnologia Carbon Board 3.0, este modelo integra uma placa de fibra de carbono na entressola que proporciona um rebote estável e uma propulsão explosiva a cada passada. Seu cabedal em Air Mesh respirável garante ventilação constante e um ajuste leve, enquanto o sistema de amortecimento de alta densidade absorve impactos severos para proteger suas articulações e reduzir a fadiga muscular. Com um design aerodinâmico marcante e solado em TPU de alta resistência ao desgaste, este supertênis oferece o equilíbrio perfeito entre tração superior e retorno de energia para dominar treinos de velocidade e maratonas com máxima eficiência."
+  },
+
+  {
+    id: 407,
+    nome: "Tênis de Corrida Profissional Ravr Road 3.0 – Placa de Carbono e Amortecimento Reativo",
+    categoria: "tenis",
+    preco:190.00,
+    imagem: "../calcados/tenis/novo 7.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Ravr Road 3.0 é o equipamento de elite projetado para corredores que buscam velocidade máxima e retorno de energia imbatível. Equipado com a tecnologia Carbon Board 3.0, este supertênis integra uma placa de fibra de carbono na entressola que proporciona uma propulsão explosiva e estabilidade excepcional a cada passada. Seu cabedal em Air Mesh de dupla camada oferece respirabilidade superior e leveza extrema, mantendo os pés frescos em percursos de longa distância. Com um design aerodinâmico agressivo e entressola de amortecimento reativo de alta densidade, o Ravr Road 3.0 minimiza a fadiga muscular e protege as articulações, garantindo que você domine maratonas e treinos de velocidade com o máximo desempenho e estilo."
+  },
+
+  {
+    id: 408,
+    nome: "Tênis On Running Cloudboom Strike – Edição Prism White & Horizon",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/novo 8.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O On Cloudboom Strike é o supertênis definitivo da On, projetado especificamente para maratonas e atletas que buscam quebrar recordes no dia da prova. Sua construção inovadora apresenta a tecnologia Bounceboard, uma estrutura que utiliza a hiperespuma Helion™ HF ultrarresponsiva para proporcionar uma propulsão explosiva e um retorno de energia inigualável a cada passo."
+  },
+
+  {
+    id: 409,
+    nome: "Tênis de Corrida Profissional Run 9 Pro – Placa de Carbono e Amortecimento Reativo",
+    categoria: "tenis",
+    preco:190.00,
+    imagem: "../calcados/tenis/novo 9.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Run 9 Pro é o equipamento de elite desenvolvido para corredores que buscam velocidade máxima e retorno de energia imbatível. Equipado com a avançada tecnologia de placa de fibra de carbono na entressola, este supertênis proporciona uma propulsão explosiva e estabilidade excepcional a cada passada, ajudando a reduzir a fadiga muscular em percursos de longa distância. Seu cabedal em mesh respirável de dupla camada oferece leveza extrema e ventilação superior, mantendo os pés frescos mesmo durante treinos intensos ou maratonas. Com um design aerodinâmico e moderno em degradê de azul e rosa, o Run 9 Pro apresenta um solado de alta densidade com amortecimento reativo que absorve impactos severos e protege as articulações. É a escolha definitiva para quem deseja dominar o asfalto com alta performance, conforto e um visual imponente."
+  },
+
+  {
+    id: 410,
+    nome: "Tênis adidas Adizero Adios Pro 3 – Blue Lucid com Placa de Carbono e Espuma Lightstrike Pro",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/novo 10.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O adidas Adizero Adios Pro 3 é o auge da tecnologia para corredores de elite, desenvolvido para quebrar recordes em maratonas e provas de longa distância. Sua entressola apresenta duas camadas da inovadora espuma Lightstrike Pro, o material mais responsivo da marca, que amortece cada impacto e garante um retorno de energia incomparável durante todo o percurso. O grande diferencial está nos ENERGYRODS 2.0, hastes com infusão de carbono integradas à entressola que proporcionam rigidez leve e uma transição de passada explosiva e eficiente. Com um cabedal em mesh ultraleve e respirável, ele oferece suporte preciso onde você mais precisa, enquanto o solado de borracha Continental™ entrega tração superior no asfalto. É o supertênis definitivo para quem busca máxima performance, velocidade e economia de energia do primeiro ao último quilômetro."
+  },
+
+  {
+    id: 411,
+    nome: "Tênis Nike Air Zoom Pegasus 38 Masculino – Triple Black com Amortecimento Reativo",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 1.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Nike Air Zoom Pegasus 38 é a evolução de um ícone, projetado para oferecer o máximo de desempenho e conforto em cada quilômetro da sua corrida. Sua construção conta com a renomada espuma Nike React, que é leve, elástica e durável, garantindo uma passada suave e responsiva. A unidade Air Zoom no antepé proporciona um retorno de energia imediato, ideal para corredores que buscam agilidade e suporte em treinos de velocidade ou longas distâncias. O cabedal em mesh de alta engenharia oferece respirabilidade superior e um ajuste clássico que se adapta ao formato do pé, mantendo o frescor necessário durante atividades intensas. Com um solado de borracha inspirado no padrão waffle, este modelo entrega tração excepcional em diversas superfícies, garantindo segurança e estabilidade. Seja para a maratona ou para o treino diário, o Pegasus 38 combina tecnologia de elite com um design Triple Black imponente e versátil."
+  },
+
+  {
+    id: 412,
+    nome: "Tênis Nike Zoom Air Masculino – Preto e Verde Neon com Amortecimento Reativo",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 2.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Nike Zoom Air foi desenvolvido para corredores e entusiastas do fitness que buscam o equilíbrio perfeito entre agilidade, suporte e estilo moderno. Seu cabedal é confeccionado em mesh de tramas abertas, proporcionando respirabilidade máxima e mantendo os pés frescos mesmo durante treinos intensos ou caminhadas prolongadas. A entressola conta com a tecnologia de amortecimento Nike Zoom, que oferece uma resposta rápida e protege as articulações ao absorver impactos severos com eficiência. O design em preto profundo com detalhes vibrantes em verde neon no solado e nos logotipos garante um visual esportivo imponente, enquanto o solado de borracha resistente entrega tração e aderência superiores em diversas superfícies urbanas."
+  },
+
+  {
+    id: 413,
+    nome: "Tênis Nike Zoom 04 Masculino – Preto e Laranja com Amortecimento Zoom Air",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 3.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Nike Zoom 04 é a fusão perfeita entre um design moderno e tecnologia de alta performance, projetado para impulsionar seu desempenho nos treinos e garantir estilo no dia a dia. Com um cabedal em mesh respirável, este modelo oferece leveza e ventilação estratégica, mantendo os pés frescos mesmo durante atividades intensas. A tecnologia Zoom Air integrada à entressola proporciona um amortecimento responsivo que absorve impactos e protege as articulações, oferecendo suporte e estabilidade em cada movimento. Versátil e arrojado, seu solado de borracha durável com padrão waffle garante tração superior em diversas superfícies, tornando-o o parceiro ideal tanto para a academia quanto para o asfalto. "
+  },
+
+  {
+    id: 414,
+    nome: "Sapatênis Hugo Boss Casual Premium – Couro Off-White com Detalhe Lateral e Solado Robusto",
+    categoria: "tenis",
+    preco:190.00,
+    imagem: "../calcados/tenis/TENIS 4.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Sapatênis Hugo Boss Casual Premium é a definição de sofisticação e conforto para o homem moderno que não abre mão de um visual impecável no dia a dia. Confeccionado em couro sintético (courino) de alta qualidade e totalmente forrado por dentro, este modelo oferece um toque macio e durabilidade superior. Seu design minimalista na cor off-white é realçado por uma faixa lateral contrastante com a icônica logomarca BOSS, conferindo um ar de exclusividade e presença. O solado plataforma de borracha, com acabamento em relevo, proporciona um amortecimento leve e excelente aderência, tornando-o a escolha ideal tanto para eventos casuais quanto para ocasiões semi-formais que exigem elegância e bem-estar."
+  },
+
+    {
+    id: 415,
+    nome: "Tênis adidas Neo Premium – Preto e Branco com Design Casual e Conforto Excepcional",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 5.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis adidas Neo Premium é a escolha perfeita para quem busca um calçado que une o DNA esportivo da marca a um estilo casual sofisticado para o dia a dia. Confeccionado com materiais de alta qualidade, este modelo apresenta um cabedal em couro premium ou tecido resistente, garantindo durabilidade e um toque macio no calce. Seu design clássico em preto é destacado pelas icônicas três listras laterais em branco e pelo logotipo Trefoil no solado e na língua, conferindo um visual autêntico e versátil que combina com diversos looks. Equipado com uma entressola de espuma leve e palmilha macia, ele proporciona um amortecimento confortável para uso prolongado, tornando-o ideal para caminhadas, escola, trabalho ou momentos de lazer."
+  },
+
+    {
+    id: 416,
+    nome: "Tênis Nike Air Zoom Pegasus 38 Masculino – Black & White com Amortecimento Reativo",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 6.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Nike Air Zoom Pegasus 38 é a escolha definitiva para corredores que buscam o equilíbrio perfeito entre conforto duradouro e resposta imediata. Projetado com a renomada espuma Nike React, este modelo oferece uma passada suave e elástica, enquanto a unidade Zoom Air no antepé proporciona um impulso extra a cada decolagem. Seu cabedal em mesh de alta engenharia garante respirabilidade máxima e um ajuste firme, mantendo os pés frescos e seguros durante treinos de velocidade ou maratonas. Com um design Black & White atemporal e solado de borracha durável para tração superior, o Pegasus 38 une a tradição de uma lenda do asfalto a tecnologias de elite para elevar sua performance."
+  },
+
+    {
+    id: 417,
+    nome: "Tênis Nike Zoom Masculino – Preto e Branco com Amortecimento Reativo",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 7.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Nike Zoom é a escolha ideal para quem busca versatilidade e alto desempenho, unindo um design esportivo moderno ao conforto necessário para o dia a dia. Seu cabedal é confeccionado em mesh de tramas abertas, que garante respirabilidade máxima e leveza, mantendo os pés frescos durante caminhadas, treinos na academia ou uso casual. A entressola conta com a tecnologia de amortecimento Zoom Air, proporcionando uma resposta rápida e suave a cada passada, enquanto o solado de borracha resistente oferece excelente tração e durabilidade em diversas superfícies. Com um visual black & white atemporal, este modelo combina facilmente com qualquer look, entregando estilo e tecnologia para quem não abre mão de qualidade e bem-estar."
+  },
+
+    {
+    id: 418,
+    nome: "Tênis adidas Runfalcon 3.0 – Preto e Branco com Amortecimento Cloudfoam",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 8.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O adidas Runfalcon 3.0 é o tênis multiesportivo ideal para quem busca o equilíbrio perfeito entre suporte, conforto e durabilidade, seja para uma corrida no parque ou para o uso casual diário. Seu cabedal é confeccionado em malha têxtil de tramas abertas, garantindo respirabilidade máxima e mantendo os pés frescos durante atividades físicas intensas. A entressola conta com a renomada tecnologia Cloudfoam, que proporciona um amortecimento macio e responsivo, oferecendo passadas suaves e reduzindo o impacto nas articulações. Com um solado de borracha de alta tração e um design Black & White atemporal, este modelo entrega segurança e estilo em qualquer superfície. Além disso, reafirmando o compromisso da marca com a sustentabilidade, o Runfalcon 3.0 é produzido com pelo menos 50% de materiais reciclados no cabedal."
+  },
+
+    {
+    id: 419,
+    nome: "Tênis adidas Runfalcon 3.0 Feminino – Preto e Pink com Amortecimento Cloudfoam",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 9.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O adidas Runfalcon 3.0 é a escolha ideal para quem busca versatilidade, conforto e suporte em cada passo, seja na esteira ou nas ruas. Este modelo apresenta um cabedal em mesh de tripla camada, que garante respirabilidade excepcional e um ajuste flexível para manter os pés frescos durante todo o exercício. Sua entressola conta com a tecnologia de amortecimento Cloudfoam, proporcionando uma sensação de maciez e passadas suaves que protegem as articulações. Com um solado de borracha durável que oferece excelente tração e um calcanhar acolchoado para suporte extra, o Runfalcon 3.0 une o DNA esportivo da marca a um design moderno em preto com detalhes vibrantes em pink, entregando alta performance e estilo para a sua rotina."
+  },
+
+    {
+    id: 420,
+    nome: "Sapatênis Hugo Boss Casual Premium – Couro Marrom Café com Solado Off-White",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 10.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Sapatênis Hugo Boss Casual Premium é o equilíbrio perfeito entre elegância clássica e conforto moderno, projetado para o homem que busca sofisticação em todos os momentos do dia. Confeccionado em couro sintético de alta qualidade na cor marrom café, este modelo apresenta um toque macio e acabamento refinado que garante durabilidade superior. O design minimalista é realçado por uma faixa lateral estilizada com a icônica assinatura BOSS, conferindo um visual exclusivo e imponente. Equipado com um solado plataforma emborrachado na cor off-white, ele oferece um amortecimento leve e excelente aderência, sendo a peça-chave para elevar qualquer look, desde o jeans casual até calças de sarja para ocasiões semi-formais."
+  },
+
+    {
+    id: 421,
+    nome: "Tênis Nike Zoom 04 Masculino – Preto e Branco com Amortecimento Reativo",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 11.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Nike Zoom 04 é a união perfeita entre uma estética moderna e o máximo desempenho atlético. Projetado para oferecer velocidade e suporte, este modelo apresenta um cabedal em mesh respirável que garante leveza e ventilação estratégica durante toda a atividade física. Sua entressola conta com a tecnologia Zoom Air, proporcionando um amortecimento responsivo e um retorno de energia eficiente para tornar cada passada mais dinâmica. Com um design arrojado em preto e branco e solado emborrachado de alta tração, o Zoom 04 entrega segurança em diferentes terrenos e um visual futurista que se destaca tanto na academia quanto no uso casual. "
+  },
+
+    {
+    id: 422,
+    nome: "Tênis Nike Revolution 5 Masculino – Black & White com Amortecimento Leve e Design Minimalista",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 12.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Tênis Nike Revolution 5 é a escolha definitiva para corredores e entusiastas do fitness que buscam o equilíbrio perfeito entre conforto duradouro e um visual moderno. Seu cabedal é confeccionado em material leve e respirável, que envolve o pé com suporte flexível, garantindo o frescor necessário durante treinos intensos ou caminhadas prolongadas. A entressola em espuma macia proporciona um amortecimento estável e responsivo, enquanto o solado de borracha com design inovador oferece excelente tração em diversas superfícies urbanas. Com um acabamento clássico em preto e o icônico logo em branco, este modelo une funcionalidade e estilo para quem deseja elevar sua performance com o máximo de leveza e bem-estar. "
+  },
+
+    {
+    id: 423,
+    nome: "Tênis Nike Renew Ride 2 Masculino – Triple Black com Amortecimento de Espuma Macia",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 13.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Nike Renew Ride 2 foi projetado para corredores casuais e para o uso diário que exige o máximo de conforto e suporte estável. Sua entressola conta com a tecnologia de espuma Renew, que é mais alta e macia do que nas versões anteriores, proporcionando uma absorção de impacto superior e uma sensação de bem-estar a cada passada. O cabedal em mesh de tramas abertas oferece respirabilidade estratégica e leveza, enquanto as sobreposições sintéticas garantem a durabilidade necessária para enfrentar a rotina urbana. Com um design Triple Black robusto e sofisticado, este modelo une a funcionalidade esportiva a um visual versátil que combina perfeitamente com qualquer look, entregando segurança e amortecimento responsivo do treino ao lazer."
+  },
+
+    {
+    id: 424,
+    nome: "Tênis Nike Legend React Masculino – Black & Orange com Amortecimento de Alta Resiliência",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 14.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:"O Nike Legend React foi projetado para corredores que buscam uma passada suave, estável e com excelente retorno de energia. Sua entressola conta com a tecnologia de espuma React, que oferece um amortecimento incrivelmente macio e responsivo, mantendo a leveza necessária para treinos diários e caminhadas. O cabedal em mesh de tramas abertas proporciona respirabilidade estratégica, enquanto as sobreposições sintéticas no mediopé garantem um ajuste seguro e durável. Com um design moderno em preto e detalhes vibrantes em laranja no Swoosh e no solado, este modelo une a funcionalidade esportiva a um visual arrojado que se destaca tanto na academia quanto no asfalto."
+  },
+
+  {
+    id: 425,
+    nome: "",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 15.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:""
+  },
+
+  {
+    id: 426,
+    nome: "",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 16.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:""
+  },
+
+
+
+  {
+    id: 427,
+    nome: "",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 17.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:""
+  },
+
+  {
+    id: 428,
+    nome: "",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 18.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:""
+  },
+
+  {
+    id: 429,
+    nome: "",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 19.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:""
+  },
+
+  {
+    id: 430,
+    nome: "",
+    categoria: "tenis",
+    preco: 190.00,
+    imagem: "../calcados/tenis/TENIS 20.jpeg",
+    tamanho: ["38", "39", "40", "41"], // NOVO CAMPO
+    descricao:""
+  },
+
+  // ================= FARDAMENTOS MILITARES =================
+  {
+    id: 500,
+    nome: "Calção tfm Oficiais e Sargentos",
+    categoria: "fardamentos militar",
+    preco: 299.90,
+    imagem: "../fardamentosMilitares/fardasMilitaresFoto/calção tfm.jpg",
+    tamanho: ["P", "M", "G", "GG"],
+    descricao:"O Calção TFM Oficial é a peça indispensável para o treinamento físico militar, projetado especificamente para atender aos padrões de regulamento de uniformes do Exército Brasileiro. Este modelo em verde oliva, caracterizado pelas duas listras brancas laterais, é o padrão utilizado por Oficiais, Subtenentes e Sargentos. Confeccionado em tecido leve de alta durabilidade (disponível em Nylon ou Poliéster), ele oferece máxima liberdade de movimento e secagem rápida durante atividades intensas. Possui cintura com elástico reforçado e cordão interno para um ajuste seguro e personalizado, além de pequenas aberturas laterais que garantem maior mobilidade em corridas e exercícios. É o acessório que une tradição militar com a performance necessária para o dia a dia na caserna." // NOVO CAMPO
+  },
+
+  {
+    id: 501,
+    nome: "CAMISA CAMUFLADA + NOME",
+    categoria: "fardamentos militar",
+    preco: 299.90,
+    imagem: "../fardamentosMilitares/fardasMilitaresFoto/CAMISA CAMUFLADA NOME.jpeg",
+    descricao: "Camisa camuflada com seu nome de guerra",
+    tamanho: ["P", "M", "G", "GG"], // NOVO CAMPO
+    descricao:"A Camiseta Camuflada Dry Fit Padrão EB é desenvolvida para oferecer o máximo desempenho em atividades de alta intensidade e uso tático militar. Confeccionada com tecnologia Dry Fit de alta qualidade, seu tecido sintético afasta o suor da pele e acelera a evaporação, mantendo o corpo seco, ventilado e com conforto térmico em climas quentes. A estampa segue o padrão oficial do Exército Brasileiro em tons de verde, marrom e bege, ideal para camuflagem em ambientes de mata atlântica. Com modelagem que se ajusta ao corpo e toque macio, esta peça é extremamente leve, resistente e de secagem rápida, sendo a escolha perfeita para treinamentos militares, academia, airsoft ou aventuras ao ar livre."
+  },
+
+  {
+    id: 502,
+    nome: "Farda Exército Brasileiro Modelo Novo (RUE 2026) – Conjunto Gandola e Calça Camuflada",
+    categoria: "fardamentos militar",
+    preco: 299.90,
+    imagem: "../fardamentosMilitares/fardasMilitaresFoto/FARDA MODELO NOVO.jpeg",
+    tamanho: ["P", "M", "G", "GG"], // NOVO CAMPO
+    descricao:"O novo fardamento operacional do Exército Brasileiro foi desenvolvido sob as diretrizes atualizadas do RUE, combinando alta tecnologia têxtil com funcionalidade tática superior. A gandola apresenta um design moderno com gola tipo padre, fechamento frontal por zíper e fechos de contato, além de bolsos inclinados nas mangas para facilitar o acesso rápido a equipamentos. A calça foi reforçada para máxima durabilidade, contando agora com oito bolsos estratégicos e um sistema de fechamento por velcro na barra, eliminando a necessidade do uso de bombacho. Confeccionado em tecido de alta solidez (Rip Stop ou liso), este conjunto oferece resistência a rasgos, baixa retenção de líquidos e conforto térmico essencial para operações prolongadas e treinamentos intensos."
+  },
+
+  {
+    id: 503,
+    nome: "Meia Esportiva Masculina Cano Médio – Branca Atoalhada Conforto",  
+    categoria: "fardamentos militar",
+    preco: 20.00,
+    imagem: "../fardamentosMilitares/fardasMilitaresFoto/meia tfm.jpg",
+    descricao:"A Meia Esportiva Cano Médio é o acessório indispensável para quem busca o equilíbrio perfeito entre conforto e performance em seus treinos ou no dia a dia. Confeccionada com uma base majoritária de algodão, ela oferece um toque macio e alta respirabilidade, mantendo os pés secos através da eficiente absorção de suor. Seu design clássico com punho canelado garante que a meia permaneça no lugar sem apertar excessivamente, enquanto o acabamento interno atoalhado proporciona amortecimento extra e proteção contra o atrito no tornozelo. Versátil e durável, este modelo unissex é ideal para diversas modalidades, desde corridas e academia até o uso casual com tênis e botas."
+  },
+
+  {
+    id: 504,
+    nome: "CAMISA TFM + NOME",
+    categoria: "fardamentos militar",
+    preco: 299.90,
+    imagem: "../fardamentosMilitares/fardasMilitaresFoto/CAMISA TFM NOME.jpeg",
+    descricao:"A Regata Masculina Dry Fit Branca é a peça essencial para quem busca máxima performance e conforto térmico, seja em treinamentos militares (TFM) ou em atividades intensas na academia e ao ar livre. Confeccionada em tecido tecnológico de alta hidrofilidade, ela absorve o suor e o dispersa rapidamente para a superfície, garantindo uma evaporação ágil que mantém o corpo seco por muito mais tempo. Sua modelagem anatômica com cavas amplas proporciona total liberdade de movimento, enquanto a costura reforçada e o material 100% poliéster oferecem alta durabilidade, resistência a rasgos e facilidade de manutenção, já que não amassa e seca rapidamente. O grande diferencial deste modelo é o espaço frontal dedicado para personalização, permitindo a estampa ou bordado do seu nome, unidade ou logomarca com acabamento profissional."
+  },
+
+  // ================= PERFUMES =================
+  {
+    id: 600,
+    nome: "Perfume Lattafa Asad Masculino Eau de Parfum",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume1.jpeg",
+    descricao:"O Lattafa Asad é a escolha definitiva para o homem que busca uma presença imponente, luxuosa e inesquecível. Lançado pela renomada casa de Dubai, este perfume árabe conquistou o mundo por sua semelhança excepcional com o Dior Sauvage Elixir, entregando uma sofisticação de alta perfumaria com um custo-benefício imbatível. Sua fragrância abre com uma explosão picante de pimenta preta e tabaco, evoluindo para um coração intrigante de café e patchouli, e finalizando com uma base quente de baunilha e âmbar que gruda na pele. Com performance de beast mode, ele oferece fixação prolongada e projeção marcante, sendo ideal para eventos noturnos, encontros ou climas amenos. O frasco de 100ml, com detalhes dourados e o icônico símbolo do leão, é um verdadeiro item de colecionador que reflete o poder e a autoridade de quem o usa."
+  },
+
+
+  {
+    id: 602,
+    nome: "Free Desodorante Colônia d'O Boticário",
+    categoria: "perfumes",
+    preco: 120.00,
+    imagem: "../perfumes/perfume2.jpeg",
+    descricao:"Free Desodorante Colônia, um clássico da linha Boticollection d'O Boticário que equilibra intensidade e frescor de forma atemporal. Pertencente à família olfativa Cítrico Amadeirada, a fragrância abre com notas vibrantes de limão e bergamota, evoluindo para um corpo aromático com lavanda e sálvia, e finalizando com um fundo sólido de musgo de carvalho e cedro. Originalmente lançada em 1981, ela é amplamente reconhecida como uma colônia compartilhável e versátil, ideal para quem busca uma sensação de liberdade e leveza no uso diário. Além de seu perfil revigorante, o produto é totalmente vegano, não testado em animais e integra a coleção que resgata os maiores sucessos históricos da perfumaria da marca."
+  },
+
+  {
+    id: 603,
+    nome: "Egeo Bomb Black Desodorante Colônia",
+    categoria: "perfumes",
+    preco: 185.00,
+    imagem: "../perfumes/perfume3.jpeg",
+    descricao:"Egeo Bomb Black Desodorante Colônia, destaca-se pelo contraste marcante entre notas de couro e o exclusivo acorde Sugar Booster Caramel, que combina caramelo salgado, baunilha e tiramisu para uma explosão doce e potente. Com uma fixação elogiada que pode ultrapassar 10 horas, a fragrância abre com toques cítricos de bergamota e limão antes de revelar seu corpo amadeirado e fundo ambarado"
+  },
+
+  {
+    id: 604,
+    nome: "Creme Acetinado Hidratante Corporal Lily",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume4.jpeg",
+    descricao:"Creme Acetinado Hidratante Corporal Lily, é um ícone de sofisticação com 250g de puro cuidado. Sua textura rica e acetinada forma uma película protetora que garante hidratação intensa por até 48 horas, evitando o ressecamento causado pelo clima. A fragrância é um floral inesquecível, extraída do lírio através do raro processo de enfleurage, que preserva a essência pura da flor. Com rápida absorção e toque seco, ele deixa a pele macia, iluminada e perfumada o dia todo. É um produto vegano, livre de parabenos e apresentado em uma elegante embalagem de vidro"
+  },
+
+  {
+    id: 605,
+    nome: "Loção Hidratante Eudora Baby",
+    categoria: "perfumes",
+    preco: 55.00,
+    imagem: "../perfumes/perfume5.jpeg",
+    descricao:"Loção Hidratante Eudora Baby é um cuidado suave desenvolvido especialmente para a pele sensível dos bebês, podendo ser utilizada desde os primeiros dias de vida. Sua fórmula exclusiva combina o extrato de calêndula com o conforto do algodão, proporcionando até 24 horas de hidratação contínua e proteção contra o ressecamento. Com textura leve e de rápida absorção, o produto não deixa a pele pegajosa e possui uma fragrância delicada que reforça o vínculo entre pais e filhos. É um item totalmente vegano, livre de corantes e parabenos, garantindo máxima segurança para os pequenos. Além disso, é testado e recomendado por pediatras, assegurando uma rotina de cuidados hipoalergênica e eficaz"
+  },
+
+  {
+    id: 606,
+    nome: "Floratta Blue Desodorante Colônia",
+    categoria: "perfumes",
+    preco: 170.00,
+    imagem: "../perfumes/perfume6.jpeg",
+    descricao:"Floratta Blue Desodorante Colônia, é um clássico d'O Boticário, ideal para quem busca uma perfumação leve e confortável. Sua fragrância Floral Musk combina notas de chá de lima, musk e gardênia, resultando em um aroma fresco que remete à sensação de banho tomado. É uma escolha versátil e atemporal para o dia a dia, sendo um dos maiores sucessos da perfumaria feminina nacional."
+  },
+
+  {
+    id: 607,
+    nome: "Sabonete em Barra Instance Morango Irresistível Eudora",
+    categoria: "perfumes",
+    preco: 35.00,
+    imagem: "../perfumes/perfume7.jpeg",
+    descricao:"Sabonete em Barra Instance Morango Irresistível da Eudora oferece uma limpeza suave com base 100% vegetal. Sua fórmula vegana e livre de parabenos cria uma espuma cremosa que perfuma a pele com uma fragrância frutal envolvente. A caixa contém 4 unidades de 80g cada, ideais para o cuidado diário, deixando o corpo macio e hidratado sem agredir a barreira natural da pele"
+  },
+
+  {
+    id: 608,
+    nome: "Kit Presente Egeo Dolce O Boticário ",
+    categoria: "perfumes",
+    preco: 175.00,
+    imagem: "../perfumes/perfume8.jpeg",
+    descricao:"Kit Presente Egeo Dolce d'O Boticário é um conjunto vibrante ideal para quem ama fragrâncias doces e divertidas. O kit contém o Egeo Dolce Desodorante Colônia (90ml), um clássico da perfumaria feminina com notas de marshmallow, sorvete de framboesa e algodão-doce, e o Egeo Dolce Merengue Mousse Hidratante Corporal (85g), que oferece até 48 horas de hidratação com uma textura leve e deliciosa. Ambos os produtos são veganos, não testados em animais e vêm em uma caixa de presente estilizada e sustentável. É a escolha perfeita para um cuidado completo que deixa a pele macia e intensamente perfumada com um toque gourmand inconfundível"
+  },
+
+  {
+    id: 609,
+    nome: "Arbo Botanic",
+    categoria: "perfumes",
+    preco: 180.00,
+    imagem: "../perfumes/perfume9.jpeg",
+    descricao:"Arbo Botanic Desodorante Colônia (100ml) d'O Boticário é uma fragrância masculina ideal para o dia a dia. Inspirada na natureza, sua pirâmide olfativa combina notas de menta, capim-limão, sálvia e sândalo, resultando em um aroma revigorante e equilibrado. O frasco icônico com relevo de folha reforça o conceito de conexão com o verde e o frescor das montanhas. É um produto vegano e cruelty-free, conhecido por sua versatilidade e sensação de liberdade"
+  },
+
+  {
+    id: 610,
+    nome: "Arbo Tradicional",
+    categoria: "perfumes",
+    preco: 180.00,
+    imagem: "../perfumes/perfume10.jpeg",
+    descricao:"Arbo Tradicional é focado no ar da montanha, sendo mais cítrico, gelado e mentolado. Suas notas principais são menta, notas verdes e sândalo, oferecendo um frescor mais clássico e revigorante."
+  },
+
+  {
+    id: 611,
+    nome: "Kit Presente L'eau de Lily Soleil",
+    categoria: "perfumes",
+    preco: 250.00,
+    imagem: "../perfumes/perfume11.jpeg",
+    descricao:"Kit Presente L'eau de Lily Soleil d'O Boticário é um conjunto sofisticado que celebra o brilho e o frescor do sol. O kit inclui o L'eau de Lily Soleil Desodorante Colônia (75ml), uma fragrância Floral Almiscarada que combina o icônico Lírio com o toque ensolarado do Ylang Ylang, e um Creme Acetinado Hidratante para Mãos (50g). Os produtos oferecem uma perfumação intensa e hidratação acetinada com toque seco, ideal para o cuidado diário. Apresentado em uma elegante caixa decorada, o kit é uma opção de presente refinada, unindo a clássica elegância da linha Lily a uma aura mais leve e luminosa"
+  },
+
+  {
+    id: 612,
+    nome: "Quasar Brave Desodorante Colônia",
+    categoria: "perfumes",
+    preco: 180.00,
+    imagem: "../perfumes/perfume12.jpeg",
+    descricao:"Quasar Brave Desodorante Colônia (100ml) d'O Boticário é uma fragrância masculina inspirada na coragem e no vigor da natureza. Sua pirâmide olfativa combina o frescor cítrico da bergamota e pera com um corpo potente que destaca a Folha de Chá Preto, um ingrediente raro e sofisticado. O fundo amadeirado de sândalo e cedro garante uma fixação marcante, ideal para o homem que busca uma perfumação versátil e autêntica. Com uma proposta revigorante, o produto é vegano e cruelty-free, equilibrando perfeitamente a elegância amadeirada com notas herbais"
+  },
+
+  {
+    id: 613,
+    nome: "Coffee Woman Seduction",
+    categoria: "perfumes",
+    preco: 250.00,
+    imagem: "../perfumes/perfume13.jpeg",
+    descricao:"Coffee Woman Seduction Desodorante Colônia (100ml) d'O Boticário é uma fragrância feminina da família Floriental Frutal, inspirada no ritual do café. Sua composição equilibra o dulçor do chocolate branco e da baunilha com o toque vibrante da lichia e do marmelo, resultando em um aroma envolvente e sedutor. O diferencial desta fragrância é o extrato de Café Arábica, que traz uma profundidade sofisticada e aconchegante à perfumação. Ideal para momentos especiais e climas amenos, o produto é vegano e cruelty-free, sendo um dos maiores sucessos da linha Coffee pela sua alta fixação e rastro marcante"
+  },
+
+  {
+    id: 614,
+    nome: "Egeo Blue",
+    categoria: "perfumes",
+    preco: 185.00,
+    imagem: "../perfumes/perfume14.jpeg",
+    descricao:"Egeo Blue Desodorante Colônia (90ml) d'O Boticário é uma fragrância masculina da família Orientais Amadeirada, conhecida por ser jovem, intensa e viciante. Sua pirâmide olfativa combina notas de saída frescas de bergamota e gengibre com um corpo quente de pimenta preta e açafrão, finalizando com um fundo envolvente de baunilha, sândalo e o toque doce do malte. Essa combinação cria um aroma marcante e sedutor, ideal para o dia a dia ou momentos de lazer. O produto é vegano, cruelty-free e apresenta um frasco moderno que reflete a personalidade vibrante e autêntica da linha Egeo"
+  },
+
+  {
+    id: 615,
+    nome: "Loção Noturna Nativa SPA Orquídea Noire",
+    categoria: "perfumes",
+    preco: 95.00,
+    imagem: "../perfumes/perfume15.jpeg",
+    descricao:"Loção Noturna Desodorante Nativa SPA Orquídea Noire (400ml) d'O Boticário é um tratamento corporal intensivo desenvolvido para agir durante o sono. Sua fórmula exclusiva combina a sofisticação da Orquídea Noire com o poder do óleo de quinoa, acelerando em até dez vezes o processo de renovação celular natural da pele. Com uma textura cremosa e fragrância floral amadeirada exótica, ela proporciona uma hidratação profunda que deixa o corpo macio, nutrido e visivelmente saudável ao acordar. É um produto vegano, cruelty-free e composto por 94% de ingredientes naturais, sendo ideal para uma rotina de autocuidado noturno que une eficácia e relaxamento"
+  },
+
+  {
+    id: 616,
+    nome: "Floratta Romance de Verão Desodorante Colônia",
+    categoria: "perfumes",
+    preco: 170.00,
+    imagem: "../perfumes/perfume16.jpeg",
+    descricao:"Floratta Romance de Verão Desodorante Colônia (75ml) d'O Boticário é uma fragrância feminina da família Floral Frutal, inspirada no frescor e na intensidade dos amores de verão. Sua pirâmide olfativa combina o brilho cítrico do limão e da bergamota com a doçura suculenta do pêssego e de frutas tropicais. No corpo, notas florais delicadas se misturam ao toque ensolarado do ylang-ylang, enquanto o fundo amadeirado de sândalo e musk garante uma fixação confortável e acolhedora. O frasco degradê em tons quentes reflete a energia vibrante da estação, sendo uma escolha perfeita para o uso diário em climas tropicais. É um produto vegano e cruelty-free, ideal para mulheres que buscam uma perfumação alegre, romântica e cheia de frescor"
+  },
+
+  {
+    id: 617,
+    nome: "Body Splash Nativa SPA Cereja Rouge",
+    categoria: "perfumes",
+    preco: 95.00,
+    imagem: "../perfumes/perfume17.jpeg",
+    descricao:"Body Splash Nativa SPA Cereja Rouge (200ml) d'O Boticário é uma colônia feminina da família Floral Frutal, inspirada no poder de sedução da cereja. Sua pirâmide olfativa combina notas suculentas de cereja com o toque sofisticado da rosa e um fundo adocicado e ambarado, resultando em uma fragrância intensa, envolvente e sensual. Ideal para ser usado após o banho ou ao longo do dia, ele oferece uma perfumação refrescante que prolonga a sensação de cuidado na pele."
+  },
+
+  {
+    id: 618,
+    nome: "Body Splash Nativa SPA Lilac",
+    categoria: "perfumes",
+    preco: 95.00,
+    imagem: "../perfumes/perfume18.jpeg",
+    descricao:"Body Splash Nativa SPA Lilac (200ml) d'O Boticário é uma fragrância feminina da família Floral Floral, inspirada na delicadeza e na força renovadora das flores. Sua pirâmide olfativa apresenta um buquê elegante de lilás, íris, violeta e lavanda, resultando em um aroma fresco, atalcado e reconfortante. Ideal para ser usado após o banho, ele prolonga a sensação de limpeza e frescor na pele com uma perfumação suave e sofisticada. O produto é vegano, cruelty-free e formulado com ecoálcool, reforçando o compromisso sustentável da marca. Com 95,8% de ingredientes naturais, é a escolha perfeita para quem busca um momento de autocuidado leve e feminino ao longo do dia "
+  },
+
+  {
+    id: 619,
+    nome: "Eudora Velvet Inspire",
+    categoria: "perfumes",
+    preco: 160.00,
+    imagem: "../perfumes/perfume19.jpeg",
+    descricao:"Eudora Velvet Inspire Desodorante Colônia (100ml) é uma fragrância feminina da família Floriental Musk, desenvolvida para exaltar a autoconfiança e a força feminina. Sua pirâmide olfativa abre com o frescor vibrante da pera e do pêssego, evoluindo para um corpo floral sofisticado com notas de jasmim e osmanthus. O fundo é marcado pela cremosidade da baunilha e a robustez do sândalo, resultando em um rastro envolvente e marcante. Ideal para mulheres que buscam inspirar e ser inspiradas, o perfume é vegano e livre de testes em animais. Sua embalagem moderna em tons degradê reflete a elegância e o mistério contidos na fragrância"
+  },
+
+  {
+    id: 620,
+    nome: "Glamour Midnight",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume20.jpeg",
+    descricao:"Glamour Midnight Desodorante Colônia (75ml) d'O Boticário é uma fragrância feminina da família Oriental Amadeirada, ideal para quem busca sofisticação e mistério nas noites. Sua pirâmide olfativa destaca-se pela intensidade das notas orientais, combinando a doçura da amêndoa com o calor do âmbar e o toque exótico da Orquídea Negra. O exclusivo acorde Hypnotic Dark traz uma densidade envolvente e sedutora, garantindo uma perfumação marcante e de alta fixação. É um produto vegano e cruelty-free, apresentado em um frasco degradê elegante que remete ao céu estrelado da meia-noite. Perfeito para momentos especiais, ele equilibra perfeitamente o brilho cítrico inicial com um fundo amadeirado profundo e luxuoso."
+  },
+
+  {
+    id: 621,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume21.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 622,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume22.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 623,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume23.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 624,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume24.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 625,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume25.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 626,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume26.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 627,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume27.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 628,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume28.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 629,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume29.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 630,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume30.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 631,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume31.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 632,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume32.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 633,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume33.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 634,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume34.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 635,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume35.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 636,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume36.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 637,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume37.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 638,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume38.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 639,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume39.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 640,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume40.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 641,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume41.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 642,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume42.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 643,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume43.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 644,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume44.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 645,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume45.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 646,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume46.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 647,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume47.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 648,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume48.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 649,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume49.jpeg",
+    descricao:""
+  },
+
+  {
+    id: 650,
+    nome: "",
+    categoria: "perfumes",
+    preco: 190.00,
+    imagem: "../perfumes/perfume50.jpeg",
+    descricao:""
+  },
+
+  // ================= CELULAR =================
+  {
+    id: 700,
+    nome: "IPHONE",
+    categoria: "celulares",
+    preco: 199.90,
+    imagem: "../eletronicos/celularesFotos/iphone16.png"
+  },
+
+  // ================= CAIXAS DE SOM =================
+  {
+    id: 800,
+    nome: "CAIXA DE SOM BOMBOX",
+    categoria: "caixa de som",
+    preco: 199.90,
+    imagem: "../eletronicos/caixaDeSomFoto/bombox.jpg"
+  },
+
+  {
+    id: 801,
+    nome: "CAIXA DE SOM JBL",
+    categoria: "caixa de som",
+    preco: 199.90,
+    imagem: "../eletronicos/caixaDeSomFoto/bombox.jpg"
+  },
+
+  // ================= ELETRÔNICOS =================
+  {
+    id: 1100,
+    nome: "CARREGADOR",
+    categoria: "eletronicos",
+    preco: 199.90,
+    imagem: "../eletronicos/eletronicosFoto/carregador3.jpeg"
+  },
+
+  {
+    id: 1101,
+    nome: "FONE",
+    categoria: "eletronicos",
+    preco: 199.90,
+    imagem: "../eletronicos/eletronicosFoto/FONE 1.jpeg"
+  },
+
+  // ================= ACESSORIO RELÓGIO ================
+  {
+    id: 901,
+    nome: "Relógio esportivo digital C-SHOCK - BLACK",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/1.jpeg",
+    descricao:"Resistência à água: Possui classificação de pelo menos 5 ATM (50 metros), adequado para natação e atividades aquáticas superficiais.\nRecursos: Inclui luz LED, cronômetro e alarme. Design: Conta com uma caixa de aproximadamente 47 mm. Uso indicado Ideal para esportes, academia, trabalho e aventura. "
+  },
+
+  {
+    id: 902,
+    nome: "Relógio esportivo digital C-SHOCK - VERELHO",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/2.jpeg",
+    descricao:"Resistência à água: Possui classificação de pelo menos 5 ATM (50 metros), adequado para natação e atividades aquáticas superficiais.\nRecursos: Inclui luz LED, cronômetro e alarme. Design: Conta com uma caixa de aproximadamente 47 mm. Uso indicado Ideal para esportes, academia, trabalho e aventura. "
+  },
+
+  {
+    id: 903,
+    nome: "Relógio esportivo digital C-SHOCK - CINZA",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/3.jpeg",
+    descricao:"Resistência à água: Possui classificação de pelo menos 5 ATM (50 metros), adequado para natação e atividades aquáticas superficiais.\nRecursos: Inclui luz LED, cronômetro e alarme. Design: Conta com uma caixa de aproximadamente 47 mm. Uso indicado Ideal para esportes, academia, trabalho e aventura. "
+  },
+
+  {
+    id: 904,
+    nome: "Relógio esportivo digital marca Aqua, modelo AQ-37. ",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/4.jpeg",
+    descricao:"Resistência à Água: Suporta submersão de até 200 metros (20ATM). Recursos: Possui alarme, cronógrafo, calendário e luz de fundo. Estrutura: Construído em material resistente com pulseira de borracha/silicone para maior conforto. Tipo: Relógio digital masculino ou unissex de uso esportivo ou tático. "
+  },
+
+  {
+    id: 905,
+    nome: "Relógio Masculino Digital Sport Militar – Resistente à Água com Cronômetro e LED",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/5.jpeg",
+    descricao:"Estilo e Durabilidade para o Seu Dia a Dia. O Relógio Digital Sport Militar é o acessório ideal para homens que buscam um design robusto unido à funcionalidade. Inspirado no estilo tático, ele é perfeito tanto para atividades físicas (academia, corrida, trilhas) quanto para o uso casual diário.Principais Funções:Visor Digital Completo: Exibição clara de horas, minutos e segundos.Calendário Automático: Visualize o dia do mês e o dia da semana com um toque.Cronômetro de Precisão: Função 1/100 segundos, ideal para cronometrar treinos e atividades.Alarme Diário: Programe seus lembretes e nunca perca um compromisso.Iluminação LED: Luz de fundo para visualização perfeita em ambientes escuros.Dual Time: Suporte para formato 12h ou 24h.Especificações Técnicas:Material da Pulseira: Borracha/Silicone de alta resistência e conforto.Material da Caixa: Resina/ABS reforçado.Resistência à Água: 30M / 3 ATM (Resistente a respingos e lavagem de mãos).Fecho: Fivela em aço inoxidável.O pacote inclui:1x Relógio Digital Sport Militar."
+  },
+
+  {
+    id: 906,
+    nome: "Relógio Digital Unissex Sport Square – Resistente à Água com Alarme e LED",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/6.jpeg",
+    descricao:"O Relógio Digital Sport Square combina um design robusto e minimalista, sendo ideal para quem busca praticidade em atividades esportivas ou no cotidiano. Equipado com um visor digital de fácil leitura, ele oferece funções essenciais como cronômetro, alarme, calendário completo com dia da semana e iluminação LED para ambientes escuros. Sua construção em resina com pulseira de silicone ajustável garante leveza e durabilidade, enquanto a resistência à água de até 30 metros permite o uso seguro em situações de contato moderado com líquidos, como lavagem das mãos ou respingos de chuva. Este modelo unissex é a escolha perfeita para estudantes e adultos que valorizam um acessório funcional com excelente custo-benefício e um visual moderno de inspiração militar."
+  },
+
+  {
+    id: 907,
+    nome: "Relógio Digital Xufeng Sport Militar Verde – À Prova D'água 30M com LED e Cronômetro",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/7.jpeg",
+    descricao:"O Relógio Xufeng Digital Sport é a combinação perfeita de resistência e funcionalidade, apresentando um design robusto em verde militar ideal para quem possui um estilo de vida ativo. Com visor digital completo, ele oferece recursos essenciais como alarme, cronômetro de precisão, calendário (mês, dia e semana) e uma potente iluminação LED para facilitar a leitura em qualquer ambiente. Sua estrutura em acetato com pulseira de borracha confortável garante leveza no pulso, enquanto a vedação para até 30 metros de profundidade permite o uso seguro em natação e atividades aquáticas superficiais. Este modelo original é reconhecido por sua durabilidade e excelente custo-benefício, sendo um acessório indispensável para treinos, trabalho ou uso casual."
+  },
+
+  {
+    id: 908,
+    nome: "Relógio Casio G-Shock Urban Utility DW-5610UU-3DR – Verde Militar",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/8.jpeg",
+    descricao:"O G-Shock DW-5610UU-3DR une a icônica resistência absoluta da Casio a um design moderno inspirado na tendência gorpcore e no estilo utilitário urbano. Com sua clássica caixa quadrada em tom verde-oliva, o modelo é construído com resina de base biológica e conta com a estrutura Carbon Core Guard, garantindo proteção extrema contra choques e impactos em um corpo leve e sustentável. Equipado com resistência à água de até 200 metros, ele oferece funcionalidades completas como cronômetro de precisão, múltiplos alarmes, calendário automático e iluminação LED de alto brilho para visibilidade total. É a escolha definitiva para quem busca um acessório de alta durabilidade que transita perfeitamente entre aventuras ao ar livre e o uso cotidiano na cidade."
+  },
+
+  {
+    id: 909,
+    nome: "",
+    categoria: "relogio",
+    preco: 199.90,
+    imagem: "../acessorios/relogioFoto/9.jpeg",
+    descricao:""
+  },
+
+  // ================= ACESSORIO ÓCULOS =================
+  {
+    id: 1000,
+    nome: "Óculos de Sol Esportivo Performance – Ciclismo e Corrida com Lente Azul Espelhada e Proteção UV400",
+    categoria: "oculos",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/BLACK BLUE.jpeg",
+    descricao:"Desenvolvido para atletas que buscam alta performance e proteção, este óculos esportivo combina um design aerodinâmico com leveza extrema, sendo ideal para ciclismo, corrida, vôlei de praia e outras atividades ao ar livre. Suas lentes panorâmicas azuis espelhadas oferecem um amplo campo de visão e contam com tecnologia UV400, que bloqueia 100% dos raios UVA e UVB, garantindo máxima segurança para a saúde dos seus olhos mesmo sob sol intenso. A armação robusta em policarbonato preto possui encaixe anatômico e hastes com aberturas de ventilação que evitam o embaçamento, proporcionando conforto prolongado e estabilidade durante movimentos de alta intensidade. É o acessório indispensável para quem não abre mão de estilo, durabilidade e uma visão nítida em qualquer terreno ou aventura esportiva."
+  },
+
+  {
+    id: 1001,
+    nome: "Óculos de Sol Esportivo Black Gold – Proteção UV400 para Ciclismo, Corrida e Treino",
+    categoria: "oculos",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/BLACK GOLD.jpeg",
+    descricao:"Os Óculos de Sol Esportivo Black Gold foram projetados para oferecer o máximo de performance e estilo, apresentando uma lente panorâmica azul espelhada que garante um campo de visão amplo e sem distorções. Sua armação em policarbonato preto é leve, flexível e durável, contando com design anatômico e hastes ventiladas que proporcionam conforto e evitam o embaçamento durante atividades intensas como ciclismo, corrida e vôlei. A tecnologia de proteção UV400 bloqueia integralmente os raios UVA e UVB, enquanto a lente espelhada reduz o brilho excessivo, oferecendo segurança ocular e nitidez visual em diversas condições de iluminação ao ar livre. Combinando um visual moderno e esportivo, este modelo é o acessório indispensável para atletas que não abrem mão de proteção superior e resistência em seus treinos diários."
+  },
+
+  {
+    id: 1002,
+    nome: "Óculos de Sol Esportivo Black Green – Proteção UV400 para Ciclismo, Bike e MTB",
+    categoria: "oculos",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/BLACK GREEN.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Green é o acessório indispensável para ciclistas e corredores que buscam performance com segurança ocular superior. Sua lente panorâmica espelhada com proteção UV400 bloqueia 100% dos raios UVA e UVB, proporcionando uma visão nítida e confortável mesmo sob luz solar intensa. Com um design aerodinâmico e armação em policarbonato de alta qualidade, o modelo é extremamente leve (aprox. 30g) e resistente a impactos, garantindo durabilidade em trilhas de MTB ou asfalto. As hastes ventiladas auxiliam na circulação de ar para evitar o embaçamento, enquanto o formato anatômico oferece estabilidade e conforto prolongado durante movimentos de alta intensidade. Seja para ciclismo, corrida, vôlei ou lazer, este modelo combina estilo moderno e tecnologia para elevar o seu desempenho em qualquer atividade ao ar livre"
+  },
+
+  {
+    id: 1005,
+    nome: "Óculos de Sol Esportivo Spider Ciclismo – Lente Multicolor com Proteção UV400",
+    categoria: "oculos",
+    preco:80.00,
+    imagem: "../acessorios/oculosFoto/RED.jpeg",
+    descricao:"Os Óculos de Sol Esportivo Spider foram desenvolvidos para oferecer o máximo de performance e proteção para ciclistas e entusiastas de atividades ao ar livre. Com um design aerodinâmico e armação em plástico leve e resistente, este modelo garante um encaixe anatômico e estável mesmo durante movimentos intensos em trilhas de MTB ou corridas de asfalto. A lente panorâmica multicolorida possui tecnologia UV400 que bloqueia 100% dos raios UVA e UVB, enquanto as aberturas de ventilação estratégicas na armação auxiliam na circulação de ar, evitando o embaçamento em situações de alta transpiração. Combinando durabilidade extrema e um visual esportivo imponente em tons de vermelho e preto, este acessório é a escolha ideal para quem busca segurança, clareza visual e conforto prolongado em qualquer aventura sob o sol."
+  },
+
+  {
+    id: 1006,
+    nome: "Óculos de Sol Esportivo White Rainbow – Proteção UV400 para Ciclismo, Corrida e Beach Tennis",
+    categoria: "oculos",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/WHITE RED GEEN.jpeg",
+    descricao:"O Óculos de Sol Esportivo White Rainbow é o acessório de alta performance definitivo para atletas que buscam proteção total e um visual moderno. Sua armação branca em policarbonato de alta resistência é extremamente leve e flexível, apresentando detalhes em vermelho nas hastes que garantem um ajuste seguro e confortável durante movimentos intensos como pedalar ou correr. A lente panorâmica com efeito camaleão/arco-íris oferece um campo de visão ampliado e conta com tecnologia UV400, que bloqueia 100% dos raios UVA e UVB nocivos. Com design aerodinâmico e aberturas de ventilação que evitam o embaçamento, este modelo unissex é ideal para diversas modalidades ao ar livre, desde o ciclismo MTB até o vôlei de praia, unindo durabilidade extrema e o máximo de conforto visual em qualquer condição de luminosidade"
+  },
+
+  {
+    id: 1003,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "oculos",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+
+  {
+    id: 1004,
+    nome: "Óculos de Sol Esportivo Polarizado – Proteção UV400 para Ciclismo, Pesca e Corrida",
+    categoria: "oculos",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision.jpeg",
+    descricao:"O Óculos de Sol Esportivo Polarizado é a escolha definitiva para quem busca o equilíbrio perfeito entre alta performance e proteção ocular superior em atividades ao ar livre. Sua armação robusta e ultraleve foi projetada com um design anatômico que garante estabilidade e conforto absoluto durante movimentos intensos, como corridas, trilhas ou ciclismo. Equipado com lentes polarizadas de alta tecnologia, este modelo elimina reflexos incômodos da água ou do asfalto, proporcionando uma visão nítida e com cores vibrantes. Além disso, a proteção UV400 integrada bloqueia 100% dos raios UVA e UVB, assegurando a máxima segurança para seus olhos mesmo sob exposição solar severa. Seja para praticar esportes de alto rendimento ou para um uso casual com visual imponente, este acessório durável é o companheiro indispensável para qualquer aventura ou para dirigir com total clareza."
+  },
+
+  // ================= CAMISAS =================
+{
+    id: 2000,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "camisas",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+
+   // ================= ESPORTES =================
+{
+    id: 3000,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "esporte",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+
+     // ================= SUPLEMENTOS =================
+{
+    id: 4000,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "suplementos",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+  
+    // ================= BRINQUEDOS =================
+{
+    id: 5000,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "brinquedos",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+  // ================= BONÉ =================
+{
+    id: 6000,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "bone",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+
+  // ================= PESCA E PRAIA =================
+{
+    id: 7000,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "pescaPraia",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+
+  // ================= CURSO E CAMPO =================
+{
+    id: 8000,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "cursoCampo",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+
+  // ================= ORTOPÉDICO =================
+  {
+    id: 9000,
+    nome: "Cotoveleira de compressão ortopédica verde",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../ortopedico/ortopedicoFoto/COTOVELEIRA.jpeg",
+    descricao:"Cotoveleira de compressão ortopédica, design elástico e respirável, oferecendo conforto durante os movimentos e suporte para alívio de dores ou prevenção de lesões. Produzida com tecidos respiráveis e tecnologia de tecelagem tridimensional 3D para ajuste superior e compressão terapêutica. ",
+  },
+
+{
+    id: 9001,
+    nome: "Faixa Sub Patelar Ajustável para joelho MBFit",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../ortopedico/ortopedicoFoto/JOELHEIRA 2.jpeg",
+    descricao:"Faixa Sub Patelar Ajustável para joelho MBFit, indicada para suporte e alívio de dores, prevenção e tratamento de lesões médias na região do joelho, Síndrome de Osgood Schlater, e prevenção de lesões durante a prática de exercícios;",
+  },
+
+{
+    id: 9003,
+    nome: "Joelheira Ortopédica Tensor Joelho Ajustável Verde",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../ortopedico/ortopedicoFoto/JOELHEIRA 4.jpeg",
+    descricao:"Joelheira ortopédica de compressão Tensor possui faixas elásticas ajustáveis para estabilidade patelar e tecido confortável.",
+  },
+
+ {
+    id: 9004,
+    nome: "Luva de Musculação e Crossfit IT-BLUE LE-6107",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../ortopedico/ortopedicoFoto/LUVA 2.jpeg",
+    descricao:"Luva de Musculação e Crossfit IT-BLUE LE-6107 desenvolvida para atletas de musculação, crossfit e ciclismo, ela combina proteção superior com um design ergonômico que garante máxima aderência e estabilidade. Fabricada em borracha de cloropreno (neoprene) de célula fechada, revestida com nylon elástico em ambos os lados, proporcionando durabilidade e um ajuste leve.",
+  },
+
+  {
+    id: 9005,
+    nome: "Munhequeira Ortopédica de Compressão Ajustável",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../ortopedico/ortopedicoFoto/LUVA.jpeg",
+    descricao:"Munhequeira Ortopédica de Compressão Ajustável projetada para oferecer suporte máximo, estabilidade e alívio de dores na região do punho e palma da mão. É o acessório ideal tanto para a prática esportiva quanto para auxílio na recuperação de lesões.  Possui uma bandagem elástica externa com fecho de alta aderência, permitindo que o usuário controle o nível de pressão conforme a necessidade.",
+  },
+
+{
+    id: 9006,
+    nome: "Mini Massageador Elétrico Portátil",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../ortopedico/ortopedicoFoto/MASSAGEADOR.jpeg",
+    descricao:"Mini Massageador Elétrico Portátil ideal para relaxamento muscular e alívio de tensões. Utiliza estimulação elétrica nervosa transcutânea (TENS) e eletroestimulação muscular (EMS). Possui chip inteligente, desligamento automático (Timed Close) e cinco modos de massagem. ",
+  },
+
+{
+    id: 9007,
+    nome: "Corretor de Postura",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../ortopedico/ortopedicoFoto/SUPORTE DE COLUNA 1.jpeg",
+    descricao:"Corretor de Postura auxilia no alinhamento da coluna e dos ombros, promovendo uma postura mais ereta e ajudando a aliviar dores nas costas e no pescoço. Possui um reforço lombar e alças ajustáveis que puxam os ombros para trás para corrigir o arqueamento das costas.  É um item unissex, podendo ser utilizado por baixo da roupa em atividades do dia a dia, no trabalho ou durante exercícios físicos.",
+  },
+
+  {
+    id: 9008,
+    nome: "Cinta Ergonômica Lombar VIC41110 Vicsa",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../ortopedico/ortopedicoFoto/SUPORTE DE COLUNA.jpeg",
+    descricao:"Cinta Ergonômica Lombar VIC41110 Vicsa, projetada para oferecer suporte à região lombar e abdominal durante atividades físicas que exigem esforço, como o levantamento de cargas. Confeccionada em elástico reforçado com costuras em nylon de alta resistência. Conta com suspensórios reguláveis e fechamento em velcro para um ajuste seguro e confortável ao corpo. Utilizada para prevenir dores e lesões na coluna.",
+  },
+
+{
+    id: 9009,
+    nome: "Ombreira Ortopédica",
+    categoria: "ortopedico",
+    preco: 199.90,
+    imagem: "../produtosEmDestaques/UMBREIRA.jpeg",
+    descricao:"Ombreira Ortopédica um suporte ajustável projetado para fornecer compressão e estabilidade à articulação do ombro. Auxilia no tratamento de lesões como tendinite, bursite, luxações e problemas no manguito rotador. Oferece suporte extra durante atividades físicas (como basquete, vôlei ou musculação) para evitar novas lesões. Ajuda a manter o ombro na posição correta e a reduzir a tensão muscular.",
+  },
+
+  // ================= FERRAMENTAS =================
+{
+    id: 10000,
+    nome: "Alicate para Anéis 7 Idea – Bico Reto para Anéis Internos e Externos",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/ALICATE BICO FINO.jpeg",
+    descricao: "Alicate para Anéis Idea 7”, ferramenta essencial para montagem, manutenção e remoção de anéis de retenção (anéis elásticos). Projetado para oferecer precisão e firmeza, possui bico reto e pontas finas que facilitam o acesso a locais estreitos.",
+  },
+
+  {
+    id: 10001,
+    nome: "Alicate Crimpador LUATEK LWJ-110 com Decapador – Ferramenta para RJ45/RJ117",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/ALICATE CRIPADOR.jpeg",
+    descricao:"Alicate Crimpador LUATEK LWJ-110, uma ferramenta multifuncional indispensável para profissionais de redes, telefonia e instalações de cabeamento estruturado. Projetado para cortar, decapar e crimpar cabos com precisão, oferece praticidade e eficiência em um único equipamento.",
+  },
+
+  {
+    id: 103,
+    nome: "Alicate de Eletricista Desencapador ONEX G7-8522 – Multifuncional de Alta Precisão",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/ALICATE DE ELETRICISTA.jpeg",
+    descricao:"Alicate de Eletricista ONEX G7-8522, ferramenta multifuncional desenvolvida para oferecer praticidade, precisão e segurança em trabalhos elétricos. Ideal para profissionais e usuários domésticos, ele permite desencapar, cortar e crimpar fios com eficiência, tornando as instalações elétricas mais rápidas e organizadas.",
+  },
+
+  {
+    id: 104,
+    nome: "Alicate Amperímetro Digital BOMVINK BOM-6004 – Medição Precisa e Segura",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/ALICATE ANPERÍMETRO DIGITAL.jpeg",
+    descricao:"Alicate Amperímetro Digital BOMVINK BOM-6004, ferramenta essencial para medições elétricas seguras e precisas. Desenvolvido para profissionais e entusiastas da elétrica, permite medir corrente sem contato direto com o condutor, garantindo maior segurança durante o uso.",
+  },
+
+  {
+    id: 105,
+    nome: "Martelo Multifuncional BOMVINK BOM-1501 – Ferramenta 7 em 1 Compacta e Versátil",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/CANIVETE.jpeg",
+    descricao:"Martelo Multifuncional BOMVINK BOM-1501, ferramenta prática e versátil, ideal para atividades domésticas, camping, emergências e pequenos reparos. Com design compacto e dobrável, reúne diversas funções em um único equipamento, oferecendo praticidade e economia de espaço. Fabricado com estrutura metálica resistente e cabo com acabamento em madeira, proporciona durabilidade, firmeza e conforto no manuseio.",
+  },
+
+  {
+    id: 106,
+    nome: "Kit de Precisão B-TEK Ferramentas – Jogo de Chaves e Bits para Manutenção Eletrônica",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/CHAVE DE BICOS.jpeg",
+    descricao:"Kit de Precisão B-TEK Ferramentas, conjunto completo desenvolvido para trabalhos delicados que exigem precisão e cuidado. Ideal para manutenção de eletrônicos, celulares, notebooks, relógios, óculos e pequenos equipamentos, este kit oferece uma ampla variedade de bits e acessórios em um estojo compacto e organizado. Com design portátil e ferramentas de alta qualidade, é perfeito tanto para profissionais quanto para uso doméstico.",
+  },
+
+  {
+    id: 107,
+    nome: "Chave teste de tensão BOMVINK BOM-6403  ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/CHAVE DE FENDA E TESTE DE TENSÃO.jpeg",
+    descricao:"Chave teste de tensão BOMVINK BOM-6403, ideal para detectar corrente elétrica em tomadas, fios e instalações residenciais. Com design transparente, material isolante e chip inteligente, garante mais segurança e precisão na identificação de fase e neutro.",
+  },
+
+  {
+    id: 108,
+    nome: "Chave Inglesa Ajustável – Ferramenta Universal com Cabo Emborrachado Antiderrapante",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/CHAVE INGLESA COM LUVA.jpeg",
+    descricao:"Chave Inglesa Ajustável, ferramenta essencial para apertar e soltar porcas e parafusos de diferentes tamanhos com praticidade e precisão. Seu mecanismo de ajuste por rosca permite adaptar a abertura da mandíbula de forma rápida, tornando-a ideal para diversas aplicações mecânicas, hidráulicas e domésticas. Com estrutura metálica resistente e cabo ergonômico emborrachado, oferece conforto, firmeza e segurança durante o uso.",
+  },
+
+  {
+    id: 109,
+    nome: "Chave Inglesa Ajustável Profissional AL-1694 Sality. ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/CHAVE INGLESA.jpeg",
+    descricao:"Chave Inglesa Ajustável Profissional AL-1694 Sality, ideal para apertar ou soltar porcas e parafusos de diversos tamanhos. Possui rosca recartilhada para ajuste fácil da abertura da mandíbula e escala métrica. Feita de Aço carbono com acabamento cromado para maior durabilidade. ",
+  },
+
+  {
+    id: 110,
+    nome: "Chave de corrente de 8 polegadas ID-2385C Idea ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/CHAVES DE CORRENTE.jpeg",
+    descricao:"Chave de corrente de 8 polegadas ID-2385C Idea, perfeita para remover filtros de óleo e serviços automotivos pesados. Construção robusta projetada para fácil utilização na remoção de filtros cilíndricos.",
+  },
+
+
+  {
+    id: 112,
+    nome: "Kit com 3 Escovas Multiuso Aço SQ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/ESCOVA DE AÇO.jpeg",
+    descricao:"Kit com 3 Escovas Multiuso Aço SQ, inclui uma escova com cerdas de aço, uma de latão e uma de nylon. Ideal para remover ferrugem, tinta, resíduos de solda e para limpezas delicadas. Cerdas metálicas/plásticas com cabo de plástico. ",
+  },
+
+
+  {
+    id: 114,
+    nome: "Ferro de Solda Elétrico Bomvink BOM-9516. ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/FERRO DE SOLDA.jpeg",
+    descricao:"Ferro de Solda Elétrico Bomvink BOM-9516, tensão de 220V, potência de 30W, ideal para trabalhos de eletrônica, pequenos reparos e soldagem de componentes",
+  },
+
+  {
+    id: 115,
+    nome: "Ferro de Solda Aço Forte D14. ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/FERRO DE SOLDA 1.jpeg",
+    descricao:"Ferro de Solda Ato Forte D14, 60W, ideal para trabalhos que exigem eficiência, feita de aço inoxidável para condução de calor.",
+  },
+
+
+  {
+    id: 119,
+    nome: "Jogo de Chaves Torx Kapbom KA-1863",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/JOGO DE CHAVES ALLEN 1.jpeg",
+    descricao:"Jogo de Chaves Torx Kapbom KA-1863 Kit com 9 peça, fabricado em aço Cromo-Vanádio (CR-V) para maior durabilidade, inclui tamanhos de T-10 a T-50, ferramenta ergonômica com tratamento especial para prolongar a vida útil.",
+  },
+
+  {
+    id: 120,
+    nome: "Jogo de Chaves Allen e Torx SQ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/JOGO DE CHAVES ALLEN E TORX.jpeg",
+    descricao:"Jogo de Chaves Torx e Allen com 08 peças, Tamanhos Allen: 1,5mm, 2,0mm, 2,5mm, Tamanhos Torx: T15, T20, T25, T27, T30. Ferramentas compactas em formato L, ideais para reparos rápidos, bicicletas e eletrônicos.",
+  },
+
+  {
+    id: 121,
+    nome: "Jogo de Chaves Allen profissional Idea",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/JOGO DE CHAVES ALLEN STATOOLS.jpeg",
+    descricao:"Jogo de Chaves Allen profissional Idea com 9 peças. Inclui chaves de 3 mm a 14 mm (3, 4, 5, 6, 7, 8, 10, 12, 14 mm). Chaves sextavadas em formato L, ideais para parafusos com encaixe interno hexagonal. Ferramenta essencial para montagem de móveis, reparos em bicicletas, máquinas e equipamentos eletrônicos.",
+  },
+
+  {
+    id: 122,
+    nome: "jogo de chaves Allen hexagonal de 9 peças da marca Idea (modelo ID-4907H).",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/JOGO DE CHAVES ALLEN.jpeg",
+    descricao:"Jogo de Chaves Allen profissional Idea com 9 peças. Inclui chaves de 3 mm a 14 mm (3, 4, 5, 6, 7, 8, 10, 12, 14 mm). Chaves sextavadas em formato L, ideais para parafusos com encaixe interno hexagonal. Ferramenta essencial para montagem de móveis, reparos em bicicletas, máquinas e equipamentos eletrônicos.",
+  },
+
+  {
+    id: 123,
+    nome: "Jogo de Chave Catraca com Soquetes Mik Tools",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/KIT DE CHAVE DE CATRACA.jpeg",
+    descricao:"Jogo de Chave Catraca com Soquetes Mik Tools inclui chave catraca, alongador e diversos soquetes para apertar ou soltar parafusos e porcas. Produzido em aço cromo vanádio, garantindo maior durabilidade e resistência contra ferrugem e corrosão. Ferramenta indispensável para manutenção automotiva e consertos em geral. ",
+  },
+
+  {
+    id: 124,
+    nome: "Jogo de Soquetes e Bits ONEX",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/KIT DE CHAVES 1.jpeg",
+    descricao:"Jogo de Soquetes e Bits ONEX contendo 46 peças organizadas em uma maleta portátil. Inclui uma catraca reversível de 1/4, soquetes de tamanhos variados (4mm a 14mm), chaves Allen, extensões e chaves de fenda/Phillips. Ideal para reparos automotivos, de bicicletas ou manutenção doméstica em geral. Geralmente fabricado em aço cromo vanádio para maior durabilidade.",
+  },
+
+  {
+    id: 125,
+    nome: "Kit Jogo Chave Catraca Soquete Bit 46 Peças Holda/Bomvik",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/KIT DE CHAVES.jpeg",
+    descricao:"Kit Jogo Chave Catraca Soquete Bit 46 Peças Holda/Bomvik Inclui soquetes, bits de diversos tipos (fenda, phillips) e uma chave catraca de 1/4. Recomendado para uso automotivo, mecânico e doméstico. Chave catraca reversível para maior praticidade no aperto e desaperto de parafusos.",
+  },
+
+  {
+    id: 126,
+    nome: "Conjunto de Ferramentas ST-619 STARMEGA",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/KIT DE FERRAMENTA 1.jpeg",
+    descricao:"Kit Jogo Chave Catraca Soquete Bit 46 Peças Holda/Bomvik Inclui soquetes, bits de diversos tipos (fenda, phillips) e uma chave catraca de 1/4. Recomendado para uso automotivo, mecânico e doméstico. Chave catraca reversível para maior praticidade no aperto e desaperto de parafusos.",
+  },
+
+  {
+    id: 127,
+    nome: "Kit de Ferramentas Luatek LWJ-176",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/KIT DE FERRAMENTA 2.jpeg",
+    descricao:"Kit de Ferramentas Luatek LWJ-176 contendo alicate universal, estilete grande (18mm), chave de fenda e chave phillips. As chaves possuem cabos emborrachados antiderrapantes, ideal para reparos domésticos e manutenção geral.",
+  },
+
+  {
+    id: 128,
+    nome: "Kit de ferramentas multiuso Starmega ST-627.",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/KIT DE FERRAMENTA.jpeg",
+    descricao:"Kit de ferramentas multiuso Starmega ST-627, inclui uma chave de fenda com ponta fenda e uma chave de fenda Phillips, acompanha um estilete de 18mm com lâmina SK5, um estojo com lâminas de reposição. Projetado com materiais duráveis e design ergonômico.",
+  },
+
+  {
+    id: 129,
+    nome: "Kit de Fusíveis Automotivos com Chave de Teste BOM-55311 Bomvink ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/KIT DE FUSIVEIS.jpeg",
+    descricao:"Kit de Fusíveis Automotivos com Chave de Teste BOM-55311 Bomvink inclui 10 fusíveis de lâmina (amperagens variadas de 3A a 30A), um testador de polaridade e um alicate jacaré para remoção. Projetado para proteger circuitos elétricos de veículos contra curto-circuito e sobrecargas. A chave de teste é usada para verificar circuitos elétricos e identificar fusíveis queimados em sistemas de 6v a 24v. Os fusíveis são coloridos para rápida identificação da amperagem. ",
+  },
+
+  {
+    id: 130,
+    nome: "Kit de Reparos de Pneus Linksky LSK-230",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/KIT DE REPAROS DE PNEUS.jpeg",
+    descricao:"Kit de Reparos de Pneus Linksky LSK-230 inclui uma ferramenta escareadora, uma ferramenta aplicadora de reparo (agulha), um tubo de solução de borracha (cola) e três reparos tipo macarrão. É ideal para reparos de emergência em furos pequenos na banda de rodagem de pneus sem câmara de carros e motos. O escareador limpa o furo, a cola vulcaniza o local, e o aplicador insere o remendo de borracha para vedar o vazamento de ar.",
+  },
+
+ 
+  {
+    id: 133,
+    nome: "Lanterna de cabeça Bomvink BOM-4003 ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/LUZ DE CABEÇA.jpeg",
+    descricao:"Lanterna de cabeça Bomvink BOM-4003 dispositivo de iluminação recarregável, Tecnologia LED COB com potência de 500 lúmens. Bateria: Capacidade de 600mAh, proporcionando autonomia.  Ideal para trabalhos manuais, camping, pesca e atividades noturnas.",
+  },
+
+
+  {
+    id: 136,
+    nome: "Multímetro Digital BOM-6012 BomvinK",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/MULTIMETRO DIGITAL 1.jpeg",
+    descricao:"Multímetro Digital BOM-6012 BomvinK mede tensão AC/DC, corrente, resistência e capacitância, além de possuir teste de diodo e bipe de continuidade. Display digital de alta definição, proteção contra sobrecarga e função de manutenção de dados. Ferramenta versátil ideal para técnicos, eletricistas e profissionais de eletrônica. ",
+  },
+
+  {
+    id: 136,
+    nome: "Multímetro Digital BOM-6002 Bomvink ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/MULTIMETRO DIGITAL 1.jpeg",
+    descricao:"Multímetro Digital BOM-6002 Bomvink Mede tensão contínua (DCV) e alternada (ACV), corrente contínua (DCA), resistência (Ω), diodos e transistores. Visor LCD de 3 1/2 dígitos e teste de continuidade (sem bip sonoro). ",
+  },
+
+  {
+    id: 137,
+    nome: "Multímetro Digital da marca Bomvink, modelo BOM-6002",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/MULTIMETRO DIGITAL.jpeg",
+    descricao:"Realiza medições de voltagem AC e DC, corrente contínua (DCA), resistência (\(\Omega \)), diodos e transistores (\(hFE\)). Possui visor LCD de 3 1/2 dígitos com capacidade máxima de 1999.  Funciona com uma bateria de 9V. Suporta tensão máxima de 1000V DC e 750V AC.  ",
+  },
+
+  {
+    id: 138,
+    nome: "Nível Laser Profissional com Trena BOM-62011 Bomvink ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/NIVELADOR A LASER.jpeg",
+    descricao:"Nível Laser Profissional com Trena BOM-62011 Bomvink Ferramenta 3 em 1 combina um laser de linha (horizontal, vertical ou cruz), uma trena de 2,5 metros e uma régua integrada de 15 cm. Possui bolhas de nível ajustáveis para garantir precisão em superfícies horizontais, verticais e em ângulos de 45º, ideal para decoração interna, como pendurar quadros, instalar prateleiras, alinhar móveis e assentar pisos. ",
+  },
+
+  {
+    id: 140,
+    nome: "Jogo de Soquetes Canhão Magnéticos BOM-5009 Bomvink",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/SOQUETE 9 PEÇAS CANHÃO MAGNETICO 5MM AO 13MM.jpeg",
+    descricao:"Jogo de Soquetes Canhão Magnéticos BOM-5009 Bomvink inclui 9 peças de soquetes canhão com tamanhos variando de 5mm a 13mm. Possui ponta magnética para facilitar a fixação de parafusos e porcas. Ferramentas projetadas para serem resistentes, duráveis e compactas.",
+  },
+
+  {
+    id: 141,
+    nome: "Kit de Chaves Soquete de 1/2 com 12 peças",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/SOQUETE DE CHAVES.jpeg",
+    descricao:"Kit de chaves soquete de 1/2 com 12 peças, ideal para diversas aplicações mecânicas. Aço cromo vanádio (CR-V), proporcionando maior durabilidade e resistência.  Inclui chaves deslizantes e junta universal para versatilidade. Tamanho padrão de 1/2 polegada.",
+  },
+
+  {
+    id: 142,
+    nome: "Sugador de Solda BOMVINK.",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/SULGADOR DE SOLDA.jpeg",
+    descricao:"Sugador de Solda BOMVINK utilizado para remover estanho derretido de placas de circuito ou componentes eletrônicos. Possui uma haste com mola que, ao ser acionada, cria um vácuo potente para aspirar a solda. Facilita a manutenção eletrônica e a substituição de componentes.",
+  },
+
+
+  {
+    id: 147,
+    nome: "Voltímetro 8 em 1 Barcelona",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/TESTE DE TENSÃO DIGITAL 1.jpeg",
+    descricao:"Voltímetro 8 em 1 Barcelona mede tensão em corrente contínua (DC) e alternada (AC). Identifica tensões de 6V, 12V, 24V, 50V, 110V, 220V e 380V através de indicadores LED. Utilizado para verificar a presença de energia em tomadas, componentes elétricos e baterias de carros. Possui design tipo caneta para fácil transporte e manuseio.",
+  },
+
+  {
+    id: 148,
+    nome: "Caneta de Teste de Voltagem Digital ST-471 Starmega ",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/TESTE DE TENSÃO DIGITAL.jpeg",
+    descricao:"Caneta de Teste de Voltagem Digital ST-471 Starmega mede tensão AC/DC em 7 estágios. Inclui teste de polaridade para corrente contínua (DC) e indica o nível de voltagem através de luzes. ",
+  },
+
+  {
+    id: 150,
+    nome: "Caneta Detectora de Tensão (Volt Alert)",
+    categoria: "ferramentas",
+    preco: 199.90,
+    imagem: "../ferramentas/ferramentasFoto/TESTE DE TENSÃO.jpeg",
+    descricao:"Caneta Detectora de Tensão (Volt Alert) usada para verificar a presença de eletricidade sem contato físico direto.  Detecta campos eletrostáticos de tensão CA sem necessidade de contato com o condutor.  Emite um alerta visual (luz vermelha) e sonoro ao detectar tensão. ",
+  },
+
+  // ================= BREVÊ E SUTACHE =================
+{
+    id: 11000,
+    nome: "Óculos de Sol Esportivo Black Wrap – Proteção UV400 para Caminhada, Corrida e Pesca",
+    categoria: "breveSutache",
+    preco: 80.00,
+    imagem: "../acessorios/oculosFoto/Óculos black vision 1.jpeg",
+    descricao:"O Óculos de Sol Esportivo Black Wrap foi desenvolvido para oferecer proteção total e conforto durante a prática de esportes ao ar livre, apresentando um design curvo que se ajusta perfeitamente ao rosto e protege contra o vento e poeira. Suas lentes com tecnologia UV400 garantem segurança absoluta ao bloquear 100% dos raios UVA e UVB, enquanto a estrutura ultra leve em policarbonato ou acetato permite o uso prolongado sem causar fadiga. Ideal para ciclismo, pesca e corrida, o modelo conta com lentes escuras que reduzem o brilho excessivo e melhoram a nitidez visual em dias de sol intenso. Com acabamento em preto fosco e hastes anatômicas, este óculos combina um estilo tático moderno com a durabilidade necessária para enfrentar qualquer aventura ou treino cotidiano"
+  },
+];
+
